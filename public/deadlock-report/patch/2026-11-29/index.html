@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11/29 アップデートまとめ | Deadlock レポート</title>
+<meta name="description" content="Deadlock 2026年11月29日アップデートの変更点を日本語で整理したまとめ。">
+<link rel="canonical" href="https://nishi-yura.github.io/deadlock-report/patch/2026-11-29/">
+<meta property="og:site_name" content="Deadlock レポート">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://nishi-yura.github.io/deadlock-report/patch/2026-11-29/">
+<meta property="og:title" content="Deadlock 11/29 アップデートまとめ">
+<meta property="og:description" content="一部を除く全ヒーローの基礎銃ダメ +4%・基礎HP +25、オブジェクトを押しやすくする変更。Midboss の咆哮が差に応じて変わる。Kelvin・Warden は弱体。">
+<meta property="og:image" content="https://nishi-yura.github.io/deadlock-report/patch/2026-11-29/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Deadlock 11/29 アップデートまとめ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2b2b2b">
+<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=IBM+Plex+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* DESIGN.md「A. スコアシート」の色と文字をそのまま使う */
+:root{
+  --page:#cfcfcb; --panel:#ffffff; --cell:#f1f1ef; --cellhover:#f7f7f5;
+  --ink:#2b2b2b; --mute:#6b6b6b; --line:#ececec; --link:#0a7cad;
+  --win:#237a35; --lose:#c92a2a; --hi:#e3f1e5; --onpage:#3f3f3f; --onpage-link:#075e84;
+  --num:"Barlow Semi Condensed","IBM Plex Sans JP",sans-serif;
+  --sans:"IBM Plex Sans JP",system-ui,sans-serif;
+  color-scheme:light;
+}
+/* ダーク：「自動」で端末がダークのときと、フッターでダークを選んだとき（html の data-theme） */
+@media (prefers-color-scheme: dark){:root:not([data-theme]){
+  --page:#161615; --panel:#222220; --cell:#2c2c2a; --cellhover:#292927;
+  --ink:#e8e8e4; --mute:#9a9a94; --line:#333331; --link:#5bb6dd;
+  --win:#5cc275; --lose:#ef6b6b; --hi:#1f3a26; --onpage:#9a9a94; --onpage-link:#5bb6dd; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --page:#161615; --panel:#222220; --cell:#2c2c2a; --cellhover:#292927;
+  --ink:#e8e8e4; --mute:#9a9a94; --line:#333331; --link:#5bb6dd;
+  --win:#5cc275; --lose:#ef6b6b; --hi:#1f3a26; --onpage:#9a9a94; --onpage-link:#5bb6dd; color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans);font-size:13px;line-height:1.7}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,p{margin:0}
+ul{margin:0}
+.num{font-family:var(--num);font-variant-numeric:tabular-nums}
+.lab{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+.bar{background:var(--ink)}
+.bar nav{max-width:760px;margin:0 auto;padding:0 16px;font-size:12px;display:flex;flex-wrap:wrap;align-items:center;column-gap:16px;white-space:nowrap}
+.bar a{display:inline-block;padding:14px 0;color:var(--panel);opacity:.8}
+.bar a:first-child{margin-right:auto;font-weight:700;opacity:1}
+.bar a:hover{opacity:1}
+@media (max-width:639px){.bar nav{column-gap:12px}}
+@media (max-width:420px){.bar .long{display:none}}
+main{max-width:760px;margin:0 auto;padding:20px 16px 12px;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.panel{background:var(--panel);padding:14px 16px 16px;display:grid;gap:10px;min-width:0}
+.crumb{font-size:12px;color:var(--mute)}
+h1{font-family:var(--num);font-size:26px;line-height:1.2;font-weight:700}
+.lede{max-width:62ch}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;margin-top:4px}
+.facts div{background:var(--cell);padding:8px 10px;display:grid;gap:2px;min-width:0}
+.facts b{font-family:var(--num);font-size:16px;font-weight:600}
+.tldr{list-style:none;padding:0;display:grid;gap:0}
+.tldr li{display:grid;grid-template-columns:28px 1fr;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.tldr li:last-child{border-bottom:0}
+.tldr .n{font-family:var(--num);font-size:20px;font-weight:700;line-height:1.2;color:var(--mute)}
+.sub{font-size:12px;font-weight:700;margin-top:6px}
+ul.list{padding-left:1.2em;display:grid;gap:4px}
+ul.list li::marker{color:var(--mute)}
+.chg{font-family:var(--num);font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap;background:var(--cell);padding:0 4px}
+.up{color:var(--win)} .down{color:var(--lose)}
+.tbl{overflow-x:auto;margin:0 -16px}
+/* 表が横にはみ出すときは、続きがある側の端を薄くする（下のスクリプトが data-more を付ける） */
+.tbl[data-more="right"]{mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent)}
+.tbl[data-more="left"]{mask-image:linear-gradient(to right,transparent,#000 14px)}
+.tbl[data-more="both"]{mask-image:linear-gradient(to right,transparent,#000 14px,#000 calc(100% - 40px),transparent)}
+table{border-collapse:collapse;width:100%;min-width:520px}
+th,td{text-align:left;padding:7px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--mute)}
+tr:last-child td{border-bottom:0}
+.k{font-weight:700;white-space:nowrap}
+.k.buff{color:var(--win)} .k.nerf{color:var(--lose)} .k.adj{color:var(--ink)} .k.fix{color:var(--mute)}
+.filters{display:flex;flex-wrap:wrap;gap:3px}
+.filters button{font:inherit;font-size:12px;font-weight:700;min-height:36px;padding:0 14px;border:0;background:var(--cell);color:var(--ink);cursor:pointer;border-bottom:2px solid transparent}
+.filters button[aria-pressed="true"]{border-bottom-color:var(--ink)}
+.filters button:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+.heroes{list-style:none;padding:0;margin:0 -16px}
+.hero{display:grid;grid-template-columns:32px 1fr;gap:10px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.hero:last-child{border-bottom:0}
+.hero[hidden]{display:none}
+.icon{width:32px;height:32px;background:#3a3a3a;color:#fff;font-size:10px;font-weight:700;display:grid;place-items:center;overflow:hidden}
+.icon img{width:100%;height:100%;object-fit:cover}
+.hero-h{display:flex;gap:10px;align-items:baseline}
+.hero-h h3{font-family:var(--num);font-size:16px;font-weight:600}
+.hero ul{padding-left:1.1em;color:var(--mute);font-size:12.5px}
+.tl{list-style:none;padding:0;display:grid}
+.tl li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}
+.tl li:last-child{border-bottom:0}
+.tl .now{font-weight:700}
+.note{background:var(--hi);padding:10px 12px}
+footer{max-width:760px;margin:0 auto;padding:8px 16px 40px;font-size:12px;color:var(--onpage)}
+footer a{display:inline-block;padding:12px 0;color:var(--onpage-link)}
+footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:16px}
+.theme{display:flex;align-items:center;gap:2px}.theme .lab{color:var(--onpage);margin-right:4px}
+.theme button{height:44px;padding:0 10px;border:0;background:none;font:inherit;font-size:12px;color:var(--onpage);cursor:pointer}
+.theme button[aria-checked="true"]{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+@media (max-width:560px){
+  .facts{grid-template-columns:1fr}
+  .tl li{grid-template-columns:1fr;gap:0}
+}
+</style>
+</head>
+<body>
+<header class="bar"><nav><a href="/deadlock-report/">Deadlock<span class="long"> レポート</span></a><a href="/deadlock-report/stats/">ヒーロー</a><a href="/deadlock-report/trends/">傾向</a><a href="/deadlock-report/teams/">チーム</a><a href="/deadlock-report/players/">選手</a><a href="/deadlock-report/compare/">比べる</a></nav></header>
+
+<main>
+<section class="panel">
+  <p class="crumb">パッチまとめ ・ 2026.11.29 ・ Minor Update</p>
+  <h1>11/29 アップデート</h1>
+  <p class="lede">11体を除く全ヒーローの基礎銃ダメージ +4% と、全員の基礎HP +25。トルーパーと Haunts の変更でオブジェクトを押しやすくし、Midboss の咆哮はネットワース差で変わるようになりました。ヒーロー個別では Kelvin と Warden が弱体です。アイテムの変更はありません。</p>
+  <div class="facts">
+    <div><span class="lab">配信</span><b>2026.11.29</b></div>
+    <div><span class="lab">変更ヒーロー</span><b>5 体</b></div>
+    <div><span class="lab">変更アイテム</span><b>0 個</b></div>
+  </div>
+</section>
+
+<section class="panel">
+  <h2 class="lab">まずはここだけ</h2>
+  <ol class="tldr">
+    <li><span class="n">1</span><span><b>撃ち合いが少し痛く、少し硬く。</b>基礎銃ダメージ <span class="chg up">+4%</span>（Haze, Holliday, Venator, Vindicta, Warden, Wraith, Vyper, Kelvin, Lady Geist, Abrams, Rat King は対象外）、全員の基礎HP <span class="chg up">+25</span>。</span></li>
+    <li><span class="n">2</span><span><b>オブジェクトを押しやすく。</b>10分以降、トルーパーのオブジェクトへのダメージが徐々に増え、30分で <span class="chg up">+25%</span>（Patron には効かない）。近くにいた人の取り分 <span class="chg up">25% → 40%</span>。</span></li>
+    <li><span class="n">3</span><span><b>Midboss の咆哮がネットワース差で変わる。</b>15%負けていればHP <span class="chg">10%</span> で咆哮・クリスタル落下まで <span class="chg">6秒</span>、15%勝っていればHP <span class="chg">60%</span>・<span class="chg">9秒</span>。互角なら今までどおり30%・7.5秒。</span></li>
+    <li><span class="n">4</span><span><b>リード側の復活ペナルティが、小さな差からかかるように。</b>相手チーム平均より裕福な人の追加復活時間が、差 <span class="chg">0〜20%</span> の間で増えていくように（以前は15〜30%）。</span></li>
+    <li><span class="n">5</span><span><b>Haunts・木箱の報酬アップ。</b>Haunts の報酬の伸び 毎分 <span class="chg up">1.08% → 1.5%</span>（30分で約9.5%多い）、Medium の報酬 <span class="chg up">71 → 85</span>、木箱の復活 <span class="chg up">180 → 165秒</span>。</span></li>
+    <li><span class="n">6</span><span><b>Kelvin・Warden を弱体。</b>Kelvin は移動速度 6.7 → 6.5m と Arctic Beam の立ち上がりが遅く、Warden は Last Stand の射程・DPS・ライフスティールが下がる。</span></li>
+  </ol>
+</section>
+
+<section class="panel">
+  <h2 class="lab">全体の変更</h2>
+  <h3 class="sub">ランク・基礎ステータス</h3>
+  <ul class="list">
+    <li>ランクでヒーローを使えるようにするのに必要なポイント <span class="chg">35 → 30</span>。</li>
+    <li>基礎銃ダメージ <span class="chg up">+4%</span>。Haze, Holliday, Venator, Vindicta, Warden, Wraith, Vyper, Kelvin, Lady Geist, Abrams, Rat King の11体は対象外。</li>
+    <li>基礎HP <span class="chg up">+25</span>（全ヒーロー）。</li>
+    <li>相手チームの平均ネットワースより裕福なプレイヤーの追加復活時間：裕福さ <span class="chg">0% → 20%</span> の間で段階的に増えるように（以前は15% → 30%）。10分から効き始め、25分で最大になるのは変わらず。</li>
+  </ul>
+  <h3 class="sub">オブジェクト</h3>
+  <ul class="list">
+    <li>オブジェクトを壊したとき、近くにいたプレイヤーの取り分 <span class="chg up">25% → 40%</span>（例：1人で Walker を倒すと、もらえるソウルが増える）。</li>
+    <li>10分以降、トルーパーのオブジェクトへのダメージが増えるように。10分で +0%、30分で <span class="chg up">+25%</span> まで上がる（Patron には効かない）。</li>
+  </ul>
+  <h3 class="sub">Haunts・木箱</h3>
+  <ul class="list">
+    <li>Haunts の報酬の伸び 毎分 <span class="chg up">1.08% → 1.5%</span>（30分で倒すと1体あたり約9.5%多い）。</li>
+    <li>Medium Haunts：報酬 <span class="chg up">71 → 85</span>、復活 <span class="chg up">290 → 280秒</span>。</li>
+    <li>Hard Haunts：復活 <span class="chg up">335 → 320秒</span>。</li>
+    <li>木箱の復活 <span class="chg up">180 → 165秒</span>。</li>
+    <li>Haunted Souls の確保速度 <span class="chg up">+7%</span>。</li>
+  </ul>
+  <h3 class="sub">Midboss</h3>
+  <ul class="list">
+    <li>咆哮が起きるHPと、Rejuvenator クリスタルが落ちるまでの時間が、チームのネットワース差（−15%〜+15%）で変わるように。15%負けているとHP <span class="chg">10%</span>・<span class="chg">6秒</span>、15%勝っているとHP <span class="chg">60%</span>・<span class="chg">9秒</span>。互角のときは今までどおり30%・7.5秒。</li>
+    <li>落下までの時間は、効果音に合わせて 6 / 6.5 / 7 / 8 / 9秒 のうち一番近い値に丸められる。</li>
+    <li>HUD の Midboss の体力バーに、自分のチームが咆哮を起こすHPの位置が印で出るように。</li>
+  </ul>
+</section>
+
+
+
+<section class="panel">
+  <h2 class="lab">ヒーロー</h2>
+  <p class="crumb">区分は主な変更の傾向で付けた目安です（公式の分類ではありません）。</p>
+  <div class="filters" role="group" aria-label="区分で絞り込み">
+    <button id="f-all" data-f="all" aria-pressed="true">すべて</button>
+    <button id="f-buff" data-f="buff" aria-pressed="false">強化</button>
+    <button id="f-nerf" data-f="nerf" aria-pressed="false">弱体</button>
+    <button id="f-adj" data-f="adj" aria-pressed="false">調整</button>
+    <button id="f-fix" data-f="fix" aria-pressed="false">修正のみ</button>
+  </div>
+  <ul class="heroes" id="heroes"></ul>
+</section>
+
+<section class="panel">
+  <h2 class="lab">最近の流れ</h2>
+  <ol class="tl">
+    <li><span class="num now">2026.11.29</span><span class="now">今回：小さな更新。基礎銃ダメ +4%・HP +25、オブジェクトと Midboss の変更、Kelvin・Warden 弱体</span></li>
+    <li><span class="num">2026.11.27</span><span>小さな更新。Apollo と Baba を強化</span></li>
+    <li><span class="num">2026.11.26</span><span>感謝祭イベント＋上記の調整</span></li>
+    <li><span class="num">2026.11.24</span><span>小さな更新：セキュリティ修正と Street Brawl のおすすめアイテム自動更新（Yoshi が Discord で告知）、ソウルバッグの非公開修正</span></li>
+    <li><span class="num">2026.11.05</span><span>ランク ベータ シーズン2開始。ソフトリセット、ヒーローBAN 3 → 4</span></li>
+    <li><span class="num">2026.11.04</span><span>アイテム・ヒーローの調整</span></li>
+    <li><span class="num">2026.10.30</span><span>ハロウィンイベント、Midboss 周辺と Rejuvenator の変更</span></li>
+    <li><span class="num">10.02 – 10.20</span><span>新ヒーロー6体を、投票で決まった順に追加（Rat King, Baba, Solomon, Deadman Danny, Violet, Nurse Harrow）</span></li>
+    <li><span class="num">2026.09.29</span><span>大型アップデート City Never Sleeps：マップ刷新、Haunts、永続バフ、期間限定ショップ</span></li>
+  </ol>
+</section>
+
+<section class="panel">
+  <h2 class="lab">出典</h2>
+  <ul class="list">
+    <li><a href="https://deadlock.wiki/Update:November_29,_2026">Deadlock Wiki – Update:November 29, 2026</a>（公式パッチノートの転載）</li>
+    <li><a href="https://deadlock.wiki/Updates">Deadlock Wiki – Updates</a></li>
+    <li><a href="https://forums.playdeadlock.com/forums/changelog.10/">公式フォーラム Changelog</a></li>
+  </ul>
+  <p class="crumb">2026.11.29 時点。数値は英語のパッチノートから訳しています。</p>
+</section>
+</main>
+
+<footer><a href="/deadlock-report/">レポート一覧</a><span class="theme" role="radiogroup" aria-label="表示"><span class="lab">表示</span><button type="button" role="radio" data-t="auto">自動</button><button type="button" role="radio" data-t="light">ライト</button><button type="button" role="radio" data-t="dark">ダーク</button></span></footer>
+
+<script>
+const IMG="/deadlock-report/img/heroes/";
+const H=[
+ ["Apollo","fencer_mm.webp","adj",["Riposte：ノックバックの横の距離を短く（浮いている時間は同じ）"]],
+ ["Baba","baba_mm.webp","buff",["Granny Long Legs：ライト近接にもスピリットダメージ（26＋0.32倍率。ヘビー近接の35%）","Feed The Birds：使っている間も近接攻撃ができるように"]],
+ ["Kelvin","kelvin_mm.webp","nerf",["移動速度 6.7 → 6.5m","Arctic Beam：DPS が当て始め25%から2.5秒かけて100%に上がるように","Arctic Beam：移動速度・連射速度の低下も同じく25%から2.5秒で100%に（説明より強くかかっていた不具合の修正。特に T1 を取る前）"]],
+ ["Warden","warden_mm.webp","nerf",["スタミナ回復 4.5 → 5.25秒","Last Stand 射程 12 → 11m、DPS 70 → 65","Last Stand ヒーローへのライフスティール 90% → 70%","Last Stand T2：ライフスティール +20% が付くように、DPS ボーナス +50 → +40"]],
+ ["Wraith","wraith_mm.webp","buff",["Card Trick T3：カードのたまる速さ +8% も付くように"]]
+];
+const L={buff:"強化",nerf:"弱体",adj:"調整",fix:"修正"};
+const ini=n=>{const c=n.replace(/[^A-Z]/g,"");return (c.length>=2?c.slice(0,2):n.slice(0,2)).toUpperCase()};
+const box=document.getElementById("heroes");
+box.innerHTML=H.map(([n,f,k,c])=>`<li class="hero" data-k="${k}"><span class="icon" title="${n}"><img src="${IMG+f}" alt="" width="32" height="32" loading="lazy" onerror="this.parentNode.textContent='${ini(n)}'"></span><div><div class="hero-h"><h3>${n}</h3><span class="k ${k}">${L[k]}</span></div><ul>${c.map(x=>`<li>${x}</li>`).join("")}</ul></div></li>`).join("");
+const btns=document.querySelectorAll(".filters button");
+btns.forEach(b=>b.addEventListener("click",()=>{
+  const f=b.dataset.f;
+  btns.forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+  box.querySelectorAll(".hero").forEach(h=>{h.hidden=!(f==="all"||h.dataset.k===f)});
+}));
+document.querySelectorAll(".tbl").forEach(el=>{
+  const upd=()=>{const max=el.scrollWidth-el.clientWidth,l=el.scrollLeft>2,r=el.scrollLeft<max-2;
+    const v=max<=2?"":l&&r?"both":r?"right":l?"left":"";if(v)el.dataset.more=v;else delete el.dataset.more};
+  el.addEventListener("scroll",upd,{passive:true});new ResizeObserver(upd).observe(el);upd();
+});
+// 表示の切り替え（サイトの他のページと同じ localStorage の "theme" を使う）
+const tb=document.querySelectorAll(".theme button");
+const cur=()=>document.documentElement.dataset.theme||"auto";
+const mark=()=>tb.forEach(b=>b.setAttribute("aria-checked",String(b.dataset.t===cur())));
+tb.forEach(b=>b.addEventListener("click",()=>{const t=b.dataset.t;if(t==="auto")delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t;
+  try{if(t==="auto")localStorage.removeItem("theme");else localStorage.setItem("theme",t)}catch(e){}mark()}));
+mark();
+</script>
+</body>
+</html>

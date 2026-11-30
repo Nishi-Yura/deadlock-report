@@ -14,15 +14,34 @@
       .join("")
       .replace(/\s+/g, " ")
       .trim()
-  const flatten = (ul, prefix = "") =>
-    [...ul.querySelectorAll(":scope > li")].flatMap((li) => {
-      const text = own(li)
-      const sub = li.querySelector(":scope > ul, :scope > ol")
-      // wiki は空の <li class="mw-empty-elt"> を挟むので飛ばす
-      if (!text && !sub) return []
-      const full = prefix && text ? `${prefix}: ${text}` : prefix || text
-      return sub ? flatten(sub, full) : [full]
-    })
+  // 中身が空の <ul><li></li></ul> は入れ子として扱わない
+  const subOf = (li) => {
+    const sub = li.querySelector(":scope > ul, :scope > ol")
+    return sub && sub.textContent.trim() ? sub : null
+  }
+  const flatten = (ul, prefix = "") => {
+    const items = [...ul.querySelectorAll(":scope > li")]
+    // 2026-11-29 のページのように、スキル名（Stats）だけの <li> の後ろに、
+    // 入れ子ではなく兄弟の <li> で変更が並ぶ書き方がある。先頭の短い <li> を見出しにする
+    const head = items[0]
+    if (items.length > 1 && head && !subOf(head)) {
+      const t = own(head)
+      // 見出しの <li> には空の <ul><li></li></ul> が付いている（普通の行には付かない）
+      if (t && t.length <= 40 && !/[.:]$/.test(t) && head.querySelector(":scope > ul, :scope > ol")) {
+        const p = prefix ? `${prefix}: ${t}` : t
+        return items.slice(1).flatMap((li) => flatten1(li, p))
+      }
+    }
+    return items.flatMap((li) => flatten1(li, prefix))
+  }
+  const flatten1 = (li, prefix) => {
+    const text = own(li)
+    const sub = subOf(li)
+    // wiki は空の <li class="mw-empty-elt"> を挟むので飛ばす
+    if (!text && !sub) return []
+    const full = prefix && text ? `${prefix}: ${text}` : prefix || text
+    return sub ? flatten(sub, full) : [full]
+  }
   const sections = []
   let sec = null
   let group = null
