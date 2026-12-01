@@ -1,0 +1,20 @@
+{
+ "title": "Update:November 30, 2026",
+ "url": "https://deadlock.wiki/Update:November_30,_2026",
+ "source": "Source: Minor Update - 11-30-2026",
+ "sections": [
+  {
+   "name": "General",
+   "groups": [
+    {
+     "name": "",
+     "lines": [
+      "Mid-Boss: Rejuvenator crystal drop time no longer depends on the net worth lead of the team that killed the Mid-Boss",
+      "Mid-Boss: Rejuvenator crystal drop time reduced from 7.5s to 6.5s",
+      "Unstable Rift: The trailing team no longer gains resists"
+     ]
+    }
+   ]
+  }
+ ]
+}

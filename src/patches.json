@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-30",
+    "path": "/deadlock-report/patch/2026-11-30/",
+    "title": "11/30 アップデート",
+    "summary": "Rejuvenator クリスタルの落下を差に関係なく一律6.5秒に。Unstable Rift の劣勢側は耐性ボーナスなし。"
+  },
+  {
     "date": "2026-11-29",
     "path": "/deadlock-report/patch/2026-11-29/",
     "title": "11/29 アップデート",
