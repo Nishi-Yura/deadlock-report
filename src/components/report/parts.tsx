@@ -47,6 +47,8 @@ export function SiteFoot() {
       <span>
         <a href="/deadlock-report/" className="inline-block py-3 text-(--onpage-link)">レポート一覧</a>
         <span className="px-2">・</span>
+        <a href="/deadlock-report/night-shift/" className="inline-block py-3 text-(--onpage-link)">Night Shift とは</a>
+        <span className="px-2">・</span>
         <a href="/deadlock-report/feed.xml" className="inline-block py-3 text-(--onpage-link)">RSS</a>
         <span className="px-2">・</span>
         <a href="/deadlock-report/glossary/" className="inline-block py-3 text-(--onpage-link)">用語集</a>

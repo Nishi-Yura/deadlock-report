@@ -21,6 +21,7 @@ const TeamsPage = page(() => import("@/pages/teams-page"), "TeamsPage")
 const TeamPage = page(() => import("@/pages/teams-page"), "TeamPage")
 const VsPage = page(() => import("@/pages/vs-page"), "VsPage")
 const GlossaryPage = page(() => import("@/pages/glossary-page"), "GlossaryPage")
+const NightShiftPage = page(() => import("@/pages/night-shift-page"), "NightShiftPage")
 const PlayersPage = page(() => import("@/pages/players-page"), "PlayersPage")
 const PlayerPage = page(() => import("@/pages/players-page"), "PlayerPage")
 
@@ -45,6 +46,7 @@ function route(): ReactNode {
     case "teams": return <TeamsPage />
     case "vs": return <VsPage />
     case "glossary": return <GlossaryPage />
+    case "night-shift": return <NightShiftPage />
     case "team": return <TeamPage slug={slug} />
     case "players": return <PlayersPage />
     case "player": return <PlayerPage slug={slug} />

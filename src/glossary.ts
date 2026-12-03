@@ -38,8 +38,8 @@ export const GLOSSARY: TermDef[] = [
   { key: "tier", term: "ティア", match: ["ティア"], group: "数字の見方", text: "アイテムの段階。値段は T1 800、T2 1,600、T3 3,200、T4 6,400 ソウル。" },
 
   // 大会
-  { key: "night-shift", term: "Night Shift", group: "大会", text: "EDL.GG で毎週開かれている Deadlock の大会。EU・NA・APAC の地域ごとにある。" },
-  { key: "stages", term: "チャレンジャー", match: ["チャレンジャー"], group: "大会", text: "Night Shift の流れ：予選の勝者がチャレンジャーへ、チャレンジャーの勝者が決勝で前回の優勝チームと戦う。" },
+  { key: "night-shift", term: "Night Shift", group: "大会", text: "EDL.GG で毎週開かれている Deadlock の大会。EU・NA・APAC の地域ごとにある。前回の優勝チームが決勝で待つ「勝ち残り」の形式（くわしくは「Night Shift とは」のページ）。" },
+  { key: "stages", term: "チャレンジャー", match: ["チャレンジャー"], group: "大会", text: "Night Shift の流れ：予選（Bo3）の勝者が、前回の決勝で負けたチームとチャレンジャー（1マップ）で戦い、その勝者が決勝（Bo3）で前回の優勝チームと戦う。配信されるのはチャレンジャーと決勝。" },
 ]
 
 export const termByKey = new Map(GLOSSARY.map((t) => [t.key, t]))

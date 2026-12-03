@@ -64,6 +64,9 @@ export function NextEvents() {
           )
         })}
       </ul>
+      <p className="m-0 border-t border-line px-4 py-2.5 text-[14px]">
+        <a href="/deadlock-report/night-shift/">Night Shift とは：配信される試合のチームの決まり方</a>
+      </p>
       <Note label="時刻について">
         日本時間。<Term k="night-shift">Night Shift</Term> の開始時刻は EDL.GG のカウントダウンから。最初の試合はふつう 15〜30 分あと。
       </Note>
