@@ -63,8 +63,6 @@ export function remindMessage(s, now = Date.now()) {
     started ? `**${name} が始まりました**` : `**まもなく ${name}**`,
     `日本時間 ${p.month}/${p.day}（${p.weekday}）${p.hour}:${p.minute} から。最初の試合はふつう 15〜30 分あと。`,
     `配信：${STREAM}`,
-    `大会ページ：${s.url}`,
-    `出場チームの成績・よく使うヒーロー：${SITE}teams/`,
   ].join("\n")
 }
 
