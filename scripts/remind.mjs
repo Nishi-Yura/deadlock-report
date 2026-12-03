@@ -144,13 +144,21 @@ if (cmd === "plan") {
     console.log("remind: DISCORD_WEBHOOK_URL が設定されていないので投稿しない")
     process.exit(0)
   }
-  const res = await fetch(webhook, {
+  if (testMin) {
+    // テストのときは、ウェブフックがどこに投稿するのかを出す（URL とトークンは出さない）
+    const info = await fetch(webhook).then((r) => r.json()).catch((e) => ({ error: String(e) }))
+    console.log(`remind: ウェブフック名「${info.name}」 サーバー ID ${info.guild_id} チャンネル ID ${info.channel_id}`)
+  }
+  const url = new URL(webhook)
+  url.searchParams.set("wait", "true")
+  const res = await fetch(url, {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ content, allowed_mentions: { parse: [] } }),
   })
   if (!res.ok) throw new Error(`Discord への投稿に失敗（${res.status}）: ${(await res.text()).slice(0, 200)}`)
-  console.log(`remind: ${s.id} を投稿した`)
+  const msg = await res.json().catch(() => ({}))
+  console.log(`remind: ${s.id} を投稿した（${res.status}、メッセージ ID ${msg.id}、チャンネル ID ${msg.channel_id}）`)
 } else if (cmd === "relay") {
   const sec = Number(opt("seconds")) || 0
   console.log(`remind: ${sec} 秒待ってから、次の実行に引き継ぐ`)
