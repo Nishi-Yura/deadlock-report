@@ -9,6 +9,11 @@ on:
   schedule:
     - cron: "5 */2 * * *"
   workflow_dispatch:
+    inputs:
+      test_minutes:
+        description: "テスト：この分数だけ待ってから、テスト用のお知らせを投稿する（空なら通常どおり）"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -30,7 +35,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+      - if: inputs.test_minutes != ''
+        run: node scripts/remind.mjs post --test "${{ inputs.test_minutes }}"
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
       - id: plan
+        if: inputs.test_minutes == ''
         run: node scripts/remind.mjs plan
       - if: steps.plan.outputs.action == 'post'
         run: node scripts/remind.mjs post --id "${{ steps.plan.outputs.id }}"
@@ -46,5 +56,5 @@ jobs:
       - if: steps.plan.outputs.action == 'relay'
         run: node scripts/remind.mjs relay --seconds "${{ steps.plan.outputs.seconds }}"
       # 投稿・待機のあとは、次の大会のためにもう一度起動する（何もなければその実行はすぐ終わる）
-      - if: steps.plan.outputs.action != 'none'
+      - if: steps.plan.outputs.action == 'post' || steps.plan.outputs.action == 'relay'
         run: gh workflow run remind.yml --ref "${{ github.ref_name }}"

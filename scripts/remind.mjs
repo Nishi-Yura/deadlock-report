@@ -58,8 +58,9 @@ export const eventId = (s) =>
 export function remindMessage(s, now = Date.now()) {
   const p = Object.fromEntries(jst.formatToParts(new Date(s.start)).map((x) => [x.type, x.value]))
   const started = now >= Date.parse(s.start)
+  const name = [s.event, s.region].filter(Boolean).join(" ")
   return [
-    started ? `**${s.event} ${s.region} が始まりました**` : `**まもなく ${s.event} ${s.region}**`,
+    started ? `**${name} が始まりました**` : `**まもなく ${name}**`,
     `日本時間 ${p.month}/${p.day}（${p.weekday}）${p.hour}:${p.minute} から。最初の試合はふつう 15〜30 分あと。`,
     `配信：${STREAM}`,
     `大会ページ：${s.url}`,
@@ -114,7 +115,18 @@ if (cmd === "plan") {
     else output({ action: "none" })
   }
 } else if (cmd === "post") {
-  const s = schedule.find((x) => x.id === opt("id"))
+  // --test N：N 分後が「知らせる時刻」になる、テスト用の大会を作って本番と同じ手順で投稿する
+  const testMin = Number(opt("test"))
+  const s = testMin
+    ? {
+        id: "test",
+        event: "【テスト投稿】お知らせの動作確認",
+        region: "",
+        url: SITE,
+        start: new Date(Date.now() + (LEAD + testMin) * MIN).toISOString(),
+        t: Date.now() + (LEAD + testMin) * MIN,
+      }
+    : schedule.find((x) => x.id === opt("id"))
   if (!s) throw new Error(`schedule.json に ${opt("id")} がない`)
   const at = s.t - LEAD * MIN
   if (at > Date.now()) {
