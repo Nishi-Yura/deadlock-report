@@ -1,0 +1,1297 @@
+{
+  "id": 5,
+  "event": "Deadlock Night Shift #67",
+  "title": "Deadlock Night Shift #67",
+  "date": "2026-12-02",
+  "headline": "11/26 パッチで強化された Violet が7マップすべてで BAN され、Leviathan と Cloud9 が優勝を続けた",
+  "series": [
+    {
+      "region": "EU",
+      "teams": [
+        "Leviathan",
+        "Kastalia"
+      ],
+      "score": [
+        2,
+        1
+      ],
+      "note": "Leviathan が優勝（3連覇）。MVP は overseas"
+    },
+    {
+      "region": "EU",
+      "stage": "チャレンジャー",
+      "teams": [
+        "Kastalia",
+        "Buff Enjoyers"
+      ],
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "region": "NA",
+      "teams": [
+        "Cloud9",
+        "YFP"
+      ],
+      "score": [
+        2,
+        0
+      ],
+      "note": "Cloud9 が優勝（10連覇）。MVP は JonJon"
+    },
+    {
+      "region": "NA",
+      "stage": "チャレンジャー",
+      "teams": [
+        "YFP",
+        "NTMR"
+      ],
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "eu1",
+      "region": "EU",
+      "no": 1,
+      "winner": "Leviathan",
+      "firstPick": "Kastalia",
+      "duration": "30:58",
+      "matchId": 147674328,
+      "flow": "Leviathan が10分で4,400、20分で1.80万リード。Mid-Boss を3回（15:01・22:29・28:40）とも取り、キル 36-15 で勝った。",
+      "teams": [
+        {
+          "name": "Kastalia",
+          "picks": [
+            "Lady Geist",
+            "Abrams",
+            "Ivy",
+            "Deadman Danny",
+            "Grey Talon",
+            "Rem"
+          ],
+          "bans": [
+            "Doorman",
+            "Pocket",
+            "Mirage"
+          ],
+          "players": [
+            [
+              "kapten",
+              "Abrams",
+              3,
+              7,
+              2,
+              27741,
+              16505,
+              7042
+            ],
+            [
+              "zxcbobi",
+              "Deadman Danny",
+              4,
+              7,
+              7,
+              28254,
+              22461,
+              3889
+            ],
+            [
+              "balaclava",
+              "Rem",
+              0,
+              7,
+              7,
+              28294,
+              7264,
+              14789
+            ],
+            [
+              "Reyache",
+              "Grey Talon",
+              4,
+              5,
+              5,
+              28453,
+              29033,
+              582
+            ],
+            [
+              "oses",
+              "Lady Geist",
+              4,
+              5,
+              6,
+              37844,
+              37212,
+              21935
+            ],
+            [
+              "Tas",
+              "Ivy",
+              0,
+              5,
+              6,
+              34284,
+              15461,
+              14530
+            ]
+          ]
+        },
+        {
+          "name": "Leviathan",
+          "picks": [
+            "Venator",
+            "Warden",
+            "Paradox",
+            "Silver",
+            "Paige",
+            "Lash"
+          ],
+          "bans": [
+            "Mina",
+            "Violet",
+            "Shiv"
+          ],
+          "players": [
+            [
+              "overseas",
+              "Venator",
+              7,
+              4,
+              18,
+              35223,
+              18394,
+              945
+            ],
+            [
+              "Sanya_sniper",
+              "Warden",
+              8,
+              0,
+              13,
+              47016,
+              26106,
+              7921
+            ],
+            [
+              "together",
+              "Silver",
+              7,
+              5,
+              12,
+              34452,
+              23278,
+              5930
+            ],
+            [
+              "empty dreams",
+              "Lash",
+              7,
+              0,
+              17,
+              47480,
+              35601,
+              12387
+            ],
+            [
+              "Dimov",
+              "Paige",
+              2,
+              2,
+              21,
+              34691,
+              22364,
+              2426
+            ],
+            [
+              "ABL",
+              "Paradox",
+              5,
+              4,
+              16,
+              41301,
+              36051,
+              5039
+            ]
+          ]
+        }
+      ],
+      "screenshot": "img/eu_m1.png",
+      "screenshotNote": "配信画面（左が Leviathan、右が Kastalia）"
+    },
+    {
+      "id": "eu2",
+      "region": "EU",
+      "no": 2,
+      "winner": "Kastalia",
+      "firstPick": "Kastalia",
+      "duration": "39:13",
+      "matchId": 147697564,
+      "flow": "10分は Leviathan が4,900リード。Kastalia が 16:55 と 24:15 の Mid-Boss を取って30分に2.94万リード。Leviathan が 32:26 と 38:15 の Mid-Boss を取って差を1,000まで詰めたが、39:13 に Kastalia が勝った。",
+      "teams": [
+        {
+          "name": "Kastalia",
+          "picks": [
+            "Lady Geist",
+            "Warden",
+            "Abrams",
+            "Silver",
+            "Lash",
+            "Holliday"
+          ],
+          "bans": [
+            "Doorman",
+            "Pocket",
+            "Shiv"
+          ],
+          "players": [
+            [
+              "balaclava",
+              "Lash",
+              4,
+              7,
+              21,
+              39998,
+              39955,
+              6403
+            ],
+            [
+              "kapten",
+              "Abrams",
+              3,
+              6,
+              17,
+              38829,
+              29007,
+              16814
+            ],
+            [
+              "zxcbobi",
+              "Silver",
+              8,
+              7,
+              15,
+              44950,
+              41822,
+              7657
+            ],
+            [
+              "Reyache",
+              "Holliday",
+              6,
+              5,
+              17,
+              42066,
+              28935,
+              6860
+            ],
+            [
+              "oses",
+              "Warden",
+              12,
+              4,
+              13,
+              55278,
+              64661,
+              8754
+            ],
+            [
+              "Tas",
+              "Lady Geist",
+              6,
+              4,
+              18,
+              46982,
+              69579,
+              49923
+            ]
+          ]
+        },
+        {
+          "name": "Leviathan",
+          "picks": [
+            "Venator",
+            "Paradox",
+            "Mirage",
+            "Nurse Harrow",
+            "Mo & Krill",
+            "Haze"
+          ],
+          "bans": [
+            "Mina",
+            "Violet",
+            "Rem"
+          ],
+          "players": [
+            [
+              "empty dreams",
+              "Haze",
+              5,
+              6,
+              13,
+              44616,
+              53800,
+              19549
+            ],
+            [
+              "overseas",
+              "Mo & Krill",
+              6,
+              7,
+              15,
+              41332,
+              41275,
+              19774
+            ],
+            [
+              "Sanya_sniper",
+              "Venator",
+              10,
+              5,
+              13,
+              51479,
+              62509,
+              6403
+            ],
+            [
+              "Dimov",
+              "Nurse Harrow",
+              0,
+              4,
+              18,
+              39103,
+              7917,
+              70470
+            ],
+            [
+              "together",
+              "Mirage",
+              8,
+              9,
+              10,
+              46654,
+              30736,
+              6834
+            ],
+            [
+              "ABL",
+              "Paradox",
+              3,
+              8,
+              17,
+              43879,
+              47099,
+              3545
+            ]
+          ]
+        }
+      ],
+      "screenshot": "img/eu_m2.png",
+      "screenshotNote": "配信画面（左が Leviathan、右が Kastalia）"
+    },
+    {
+      "id": "eu3",
+      "region": "EU",
+      "no": 3,
+      "winner": "Leviathan",
+      "firstPick": "Leviathan",
+      "duration": "24:38",
+      "matchId": 147726071,
+      "flow": "Leviathan が10分で8,200、20分で2.92万リード。19:14 の Mid-Boss も取り、キル 32-3 のまま 24:38 で勝った。",
+      "teams": [
+        {
+          "name": "Leviathan",
+          "picks": [
+            "Venator",
+            "Pocket",
+            "Paradox",
+            "Mirage",
+            "Paige",
+            "Billy"
+          ],
+          "bans": [
+            "Mina",
+            "Warden",
+            "Deadman Danny"
+          ],
+          "players": [
+            [
+              "overseas",
+              "Billy",
+              7,
+              0,
+              20,
+              27882,
+              22449,
+              2825
+            ],
+            [
+              "empty dreams",
+              "Pocket",
+              8,
+              0,
+              12,
+              36921,
+              32386,
+              1124
+            ],
+            [
+              "Sanya_sniper",
+              "Venator",
+              4,
+              0,
+              14,
+              32797,
+              21554,
+              5592
+            ],
+            [
+              "Dimov",
+              "Paige",
+              3,
+              1,
+              18,
+              28497,
+              12775,
+              2281
+            ],
+            [
+              "together",
+              "Mirage",
+              7,
+              1,
+              13,
+              28778,
+              30027,
+              7292
+            ],
+            [
+              "ABL",
+              "Paradox",
+              3,
+              1,
+              22,
+              29153,
+              28074,
+              4435
+            ]
+          ]
+        },
+        {
+          "name": "Kastalia",
+          "picks": [
+            "McGinnis",
+            "Doorman",
+            "Abrams",
+            "Silver",
+            "Ivy",
+            "Rem"
+          ],
+          "bans": [
+            "Violet",
+            "Lady Geist",
+            "Shiv"
+          ],
+          "players": [
+            [
+              "kapten",
+              "Abrams",
+              1,
+              9,
+              0,
+              17518,
+              4637,
+              3972
+            ],
+            [
+              "zxcbobi",
+              "Silver",
+              0,
+              8,
+              2,
+              18733,
+              16633,
+              5023
+            ],
+            [
+              "balaclava",
+              "Rem",
+              0,
+              4,
+              3,
+              18737,
+              8225,
+              8719
+            ],
+            [
+              "Reyache",
+              "Doorman",
+              0,
+              4,
+              1,
+              21185,
+              12494,
+              4622
+            ],
+            [
+              "oses",
+              "McGinnis",
+              2,
+              5,
+              0,
+              23525,
+              19287,
+              9066
+            ],
+            [
+              "Tas",
+              "Ivy",
+              0,
+              2,
+              1,
+              25772,
+              11814,
+              10219
+            ]
+          ]
+        }
+      ],
+      "screenshot": "img/eu_m3.png",
+      "screenshotNote": "配信画面（左が Leviathan、右が Kastalia）"
+    },
+    {
+      "id": "euc1",
+      "region": "EU",
+      "stage": "チャレンジャー",
+      "no": 1,
+      "winner": "Kastalia",
+      "firstPick": "Kastalia",
+      "duration": "34:10",
+      "matchId": 147644504,
+      "flow": "15分は Buff Enjoyers が2,900リード、20分でほぼ互角。Kastalia が 22:55 と 31:18 の Mid-Boss を取って30分に3.07万リードし、キル 40-17 で勝った。",
+      "teams": [
+        {
+          "name": "Kastalia",
+          "picks": [
+            "Mina",
+            "Warden",
+            "Abrams",
+            "Shiv",
+            "Grey Talon",
+            "Rem"
+          ],
+          "bans": [
+            "Doorman",
+            "Pocket",
+            "Billy"
+          ],
+          "players": [
+            [
+              "kapten",
+              "Abrams",
+              4,
+              2,
+              27,
+              40366,
+              34743,
+              14552
+            ],
+            [
+              "zxcbobi",
+              "Shiv",
+              10,
+              5,
+              13,
+              39757,
+              29448,
+              4698
+            ],
+            [
+              "balaclava",
+              "Rem",
+              2,
+              2,
+              26,
+              37634,
+              21686,
+              37070
+            ],
+            [
+              "Reyache",
+              "Grey Talon",
+              8,
+              3,
+              21,
+              38956,
+              43089,
+              1665
+            ],
+            [
+              "Tas",
+              "Warden",
+              5,
+              3,
+              23,
+              41546,
+              39178,
+              7686
+            ],
+            [
+              "oses",
+              "Mina",
+              11,
+              2,
+              20,
+              46381,
+              47178,
+              15559
+            ]
+          ]
+        },
+        {
+          "name": "Buff Enjoyers",
+          "picks": [
+            "Venator",
+            "Paige",
+            "Paradox",
+            "Lash",
+            "McGinnis",
+            "Mo & Krill"
+          ],
+          "bans": [
+            "Lady Geist",
+            "Violet",
+            "Deadman Danny"
+          ],
+          "players": [
+            [
+              "Zerggy",
+              "McGinnis",
+              3,
+              6,
+              3,
+              37408,
+              36078,
+              22115
+            ],
+            [
+              "hoot",
+              "Venator",
+              4,
+              6,
+              5,
+              33445,
+              22215,
+              5372
+            ],
+            [
+              "cosmetical",
+              "Lash",
+              3,
+              7,
+              5,
+              35490,
+              20911,
+              9026
+            ],
+            [
+              "vraic",
+              "Paradox",
+              5,
+              5,
+              6,
+              32427,
+              50073,
+              2499
+            ],
+            [
+              "lystic",
+              "Mo & Krill",
+              2,
+              10,
+              1,
+              26346,
+              22818,
+              9783
+            ],
+            [
+              "obikym",
+              "Paige",
+              0,
+              6,
+              10,
+              23300,
+              17251,
+              4182
+            ]
+          ]
+        }
+      ],
+      "screenshot": "img/eu_c1.png",
+      "screenshotNote": "配信画面（左が Buff Enjoyers、右が Kastalia）"
+    },
+    {
+      "id": "na1",
+      "region": "NA",
+      "no": 1,
+      "winner": "Cloud9",
+      "firstPick": "Cloud9",
+      "duration": "28:26",
+      "matchId": 147787526,
+      "flow": "Cloud9 が10分で5,200、20分で1.46万リード。Mid-Boss を2回（19:23・26:39）とも取り、キル 39-11 で勝った。",
+      "teams": [
+        {
+          "name": "Cloud9",
+          "picks": [
+            "Apollo",
+            "Abrams",
+            "Paige",
+            "Seven",
+            "Pocket",
+            "Holliday"
+          ],
+          "bans": [
+            "Bebop",
+            "Mirage",
+            "Silver"
+          ],
+          "players": [
+            [
+              "Lomein",
+              "Abrams",
+              8,
+              2,
+              20,
+              34290,
+              24275,
+              10754
+            ],
+            [
+              "Zeno",
+              "Holliday",
+              10,
+              0,
+              20,
+              35185,
+              35956,
+              4633
+            ],
+            [
+              "JonJon",
+              "Seven",
+              5,
+              3,
+              16,
+              39837,
+              21834,
+              1267
+            ],
+            [
+              "average",
+              "Apollo",
+              5,
+              3,
+              21,
+              34683,
+              30119,
+              8061
+            ],
+            [
+              "Saiah",
+              "Paige",
+              7,
+              1,
+              22,
+              32113,
+              19732,
+              7488
+            ],
+            [
+              "League",
+              "Pocket",
+              4,
+              2,
+              13,
+              41140,
+              32556,
+              1548
+            ]
+          ]
+        },
+        {
+          "name": "YFP",
+          "picks": [
+            "Venator",
+            "Warden",
+            "Nurse Harrow",
+            "Paradox",
+            "Mina",
+            "Mo & Krill"
+          ],
+          "bans": [
+            "Violet",
+            "Shiv",
+            "Dynamo"
+          ],
+          "players": [
+            [
+              "Lefaa",
+              "Mina",
+              2,
+              1,
+              3,
+              32741,
+              24171,
+              8915
+            ],
+            [
+              "rocaine",
+              "Warden",
+              3,
+              6,
+              5,
+              29834,
+              18391,
+              1108
+            ],
+            [
+              "Goober",
+              "Paradox",
+              2,
+              9,
+              6,
+              23705,
+              22656,
+              2636
+            ],
+            [
+              "Zirbzy",
+              "Nurse Harrow",
+              0,
+              5,
+              7,
+              23750,
+              4035,
+              21303
+            ],
+            [
+              "Braeden",
+              "Venator",
+              2,
+              6,
+              5,
+              27942,
+              18722,
+              915
+            ],
+            [
+              "Calc",
+              "Mo & Krill",
+              2,
+              12,
+              4,
+              23083,
+              14877,
+              4939
+            ]
+          ]
+        }
+      ],
+      "screenshot": "img/na_m1.png",
+      "screenshotNote": "配信画面（左が Cloud9、右が YFP）"
+    },
+    {
+      "id": "na2",
+      "region": "NA",
+      "no": 2,
+      "winner": "Cloud9",
+      "firstPick": "Cloud9",
+      "duration": "29:25",
+      "matchId": 147812257,
+      "flow": "Cloud9 が15分で2.13万リード。YFP が 18:23 の Mid-Boss を取って20分には4,600差まで詰めたが、Cloud9 が 27:18 の Mid-Boss を取ってキル 47-18 で勝った。",
+      "teams": [
+        {
+          "name": "Cloud9",
+          "picks": [
+            "Apollo",
+            "Paige",
+            "Holliday",
+            "Seven",
+            "Pocket",
+            "Yamato"
+          ],
+          "bans": [
+            "Bebop",
+            "Mirage",
+            "Venator"
+          ],
+          "players": [
+            [
+              "Zeno",
+              "Yamato",
+              8,
+              5,
+              22,
+              34165,
+              30004,
+              13704
+            ],
+            [
+              "JonJon",
+              "Seven",
+              8,
+              2,
+              20,
+              40176,
+              28615,
+              2720
+            ],
+            [
+              "Lomein",
+              "Holliday",
+              10,
+              1,
+              24,
+              38960,
+              37161,
+              2311
+            ],
+            [
+              "average",
+              "Apollo",
+              10,
+              6,
+              14,
+              34298,
+              29372,
+              5029
+            ],
+            [
+              "Saiah",
+              "Paige",
+              7,
+              2,
+              26,
+              34584,
+              20174,
+              7095
+            ],
+            [
+              "League",
+              "Pocket",
+              4,
+              2,
+              19,
+              44461,
+              35122,
+              1175
+            ]
+          ]
+        },
+        {
+          "name": "YFP",
+          "picks": [
+            "Warden",
+            "Abrams",
+            "Paradox",
+            "Mina",
+            "Calico",
+            "Rem"
+          ],
+          "bans": [
+            "Violet",
+            "Shiv",
+            "Dynamo"
+          ],
+          "players": [
+            [
+              "Calc",
+              "Abrams",
+              2,
+              9,
+              8,
+              32042,
+              12612,
+              4702
+            ],
+            [
+              "Goober",
+              "Paradox",
+              4,
+              8,
+              9,
+              27297,
+              19355,
+              1282
+            ],
+            [
+              "Lefaa",
+              "Mina",
+              4,
+              6,
+              6,
+              36969,
+              22729,
+              7490
+            ],
+            [
+              "rocaine",
+              "Warden",
+              5,
+              8,
+              5,
+              34974,
+              26872,
+              1414
+            ],
+            [
+              "Braeden",
+              "Calico",
+              2,
+              7,
+              13,
+              26766,
+              18146,
+              6999
+            ],
+            [
+              "Zirbzy",
+              "Rem",
+              1,
+              9,
+              8,
+              25401,
+              4675,
+              14209
+            ]
+          ]
+        }
+      ],
+      "screenshot": "img/na_m2.png",
+      "screenshotNote": "配信画面（左が Cloud9、右が YFP）"
+    },
+    {
+      "id": "nac1",
+      "region": "NA",
+      "stage": "チャレンジャー",
+      "no": 1,
+      "winner": "YFP",
+      "firstPick": "NTMR",
+      "duration": "28:54",
+      "matchId": 147754097,
+      "flow": "YFP が10分で7,800、20分で2.46万リード。NTMR は 24:40 の Mid-Boss を取ったが、キル 4-42 で負けた。",
+      "teams": [
+        {
+          "name": "NTMR",
+          "picks": [
+            "Mirage",
+            "Holliday",
+            "Billy",
+            "Solomon",
+            "Drifter",
+            "Vyper"
+          ],
+          "bans": [
+            "Violet",
+            "Venator",
+            "Abrams"
+          ],
+          "players": [
+            [
+              "lekmaluco",
+              "Drifter",
+              0,
+              9,
+              1,
+              21751,
+              21286,
+              2376
+            ],
+            [
+              "soyer",
+              "Billy",
+              0,
+              6,
+              2,
+              27560,
+              14364,
+              3644
+            ],
+            [
+              "machine",
+              "Solomon",
+              1,
+              9,
+              2,
+              23988,
+              28798,
+              0
+            ],
+            [
+              "1Worst",
+              "Vyper",
+              2,
+              6,
+              0,
+              30845,
+              16230,
+              4393
+            ],
+            [
+              "LaroKashi",
+              "Mirage",
+              0,
+              7,
+              2,
+              23908,
+              22744,
+              7873
+            ],
+            [
+              "Sniper",
+              "Holliday",
+              1,
+              5,
+              2,
+              25790,
+              21163,
+              2460
+            ]
+          ]
+        },
+        {
+          "name": "YFP",
+          "picks": [
+            "Warden",
+            "Lady Geist",
+            "Paige",
+            "Bebop",
+            "Silver",
+            "Calico"
+          ],
+          "bans": [
+            "Nurse Harrow",
+            "Shiv",
+            "Mina"
+          ],
+          "players": [
+            [
+              "Lefaa",
+              "Lady Geist",
+              1,
+              1,
+              25,
+              38275,
+              35886,
+              30343
+            ],
+            [
+              "rocaine",
+              "Warden",
+              7,
+              1,
+              18,
+              35156,
+              35169,
+              2412
+            ],
+            [
+              "Calc",
+              "Silver",
+              8,
+              1,
+              19,
+              32097,
+              26666,
+              4518
+            ],
+            [
+              "Goober",
+              "Bebop",
+              9,
+              0,
+              25,
+              31534,
+              32815,
+              10209
+            ],
+            [
+              "Braeden",
+              "Calico",
+              12,
+              1,
+              17,
+              33030,
+              35181,
+              13001
+            ],
+            [
+              "Zirbzy",
+              "Paige",
+              5,
+              0,
+              28,
+              31532,
+              14506,
+              5378
+            ]
+          ]
+        }
+      ],
+      "screenshot": "img/na_c1.png",
+      "screenshotNote": "配信画面（左が NTMR、右が YFP）"
+    }
+  ],
+  "heroNote": "Paige は6マップで使われて5勝。Warden は #66 では0マップだったが、今回は6マップで4勝。#66 で12マップすべてに出た Billy は2マップだけ。Wraith と Kelvin（どちらも 11/26 と 11/29 に弱体）はピックも BAN もなかった。7マップだけなので、今回の結果として読む。",
+  "banNote": "Violet は7マップすべてで BAN（5チームが BAN した）。Shiv は6マップ、Mina は4マップで BAN。Kastalia はチャレンジャーと決勝 Map 1・2 の3マップで Doorman と Pocket を BAN した。",
+  "takeaways": [
+    {
+      "title": "Violet は7マップすべてで BAN された",
+      "body": "パッチ前の #66（11/25）では8マップで使われて1勝7敗だった。11/26 パッチで Living Ink T3 の弾ダメが +30 → +45% になった後の今回は、7マップすべてでどちらかのチームが BAN し、1度もピックされなかった。"
+    },
+    {
+      "title": "最初の Mid-Boss は #66 より平均4分半早く倒れ、試合も4分短くなった",
+      "body": "同じチャレンジャーと決勝の7マップで比べると、最初の Mid-Boss は平均 22:54 → 18:27、試合時間は平均 35:07 → 30:49。11/26 パッチで Mid-Boss の HP は 15,600 → 12,500 に下がっている。"
+    },
+    {
+      "title": "最後の Mid-Boss を取ったチームが負けたマップが2つあった",
+      "body": "#66 では12マップ中11マップで最後の Mid-Boss を取ったチームが勝ったが、今回は7マップ中5マップ。EU 決勝 Map 2 の Leviathan は 32:26 と 38:15 の Mid-Boss を取って2.94万ソウル差を1,000まで詰めたが負けた。NA チャレンジャーの NTMR は 24:40 に取ったが、キル 4-42 で負けた。"
+    }
+  ],
+  "practice": [
+    "自分の試合で、最初の Mid-Boss が何分に倒れたか",
+    "Violet を通した試合と BAN した試合の勝敗"
+  ],
+  "sources": [
+    {
+      "label": "Deadlock API（マッチデータ）",
+      "url": "https://api.deadlock-api.com/"
+    },
+    {
+      "label": "Night Shift #67 配信アーカイブ（YouTube）",
+      "url": "https://www.youtube.com/watch?v=JvxOjBEaHE0"
+    },
+    {
+      "label": "Deadlock Night Shift 67 EU（EDL.GG）",
+      "url": "https://edl.gg/events/deadlock-night-shift-67-eu"
+    },
+    {
+      "label": "Deadlock Night Shift 67 NA（EDL.GG）",
+      "url": "https://edl.gg/events/deadlock-night-shift-67-na"
+    },
+    {
+      "label": "EU 決勝シリーズ（EDL.GG）",
+      "url": "https://edl.gg/events/deadlock-night-shift-67-eu/series/grand-final-1-deadlock-night-shift-67-eu-template-grand-final"
+    },
+    {
+      "label": "NA 決勝シリーズ（EDL.GG）",
+      "url": "https://edl.gg/events/deadlock-night-shift-67-na/series/grand-final-1-deadlock-night-shift-67-na-template-grand-final"
+    }
+  ]
+}

@@ -71,7 +71,7 @@ for (const g of groups) {
   }
   for (const mid of ids.split(",").map(Number)) {
     if (r.maps.some((m) => m.matchId === mid)) continue
-    const same = r.maps.filter((m) => m.region === region && stageOf(m) === stage)
+    const same = r.maps.filter((m) => m.matchId && m.region === region && stageOf(m) === stage)
     const no = same.length + 1
     const code = STAGE_CODE[stage] ?? "x"
     r.maps.push({
