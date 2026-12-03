@@ -95,6 +95,20 @@ export function NightShiftPage() {
           </Note>
         </Panel>
 
+        <Panel delay={0.08}>
+          <Label>参加するには</Label>
+          <ol className="m-0 list-decimal py-2 pr-4 pl-9 leading-[1.7]">
+            <li>
+              大会の公式 Discord <a href="https://discord.gg/dlns">discord.gg/dlns</a> に入る。参加の受付・締め切り・ルールはここで案内されています（EDL.GG の大会ページには申し込みボタンはありません）。
+            </li>
+            <li>チームで予選に申し込む。新しいチームは、ほぼ必ず予選からです。</li>
+            <li>予選（Bo3）に勝つと、本番の配信でチャレンジャーに出られる。そこでも勝てば決勝で前回の優勝チームと戦います。</li>
+          </ol>
+          <Note label="分かっていないこと">
+            参加の条件（ランク・地域・人数など）と申し込みのやり方は、Discord の中でしか案内されておらず、このサイトでは確かめられていません。APAC の受付が同じ Discord かどうかも未確認です。過去の特別大会（Night Shift Open）では Challonge で受け付けていたこともあり、回によって変わることがあります。Discord の説明文では、開催は「毎週水曜 EU 22時／米東部 16時」とされています。
+          </Note>
+        </Panel>
+
         <Panel delay={0.1}>
           <Label>日程（日本時間）</Label>
           <div className="overflow-x-auto px-4 pt-2 pb-2">
