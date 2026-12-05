@@ -108,6 +108,7 @@
 "2922054143":{"name":"Rusted Barrel","tier":1,"slot":"spirit","cost":800,"img":"/deadlock-report/img/items/2922054143.webp"},
 "2947183272":{"name":"Radiant Regeneration","tier":3,"slot":"spirit","cost":3200,"img":"/deadlock-report/img/items/2947183272.webp"},
 "2951612397":{"name":"Duration Extender","tier":2,"slot":"spirit","cost":1600,"img":"/deadlock-report/img/items/2951612397.webp"},
+"2956256701":{"name":"Healing Nova","tier":3,"slot":"vitality","cost":3200,"img":"/deadlock-report/img/items/2956256701.webp"},
 "2971868509":{"name":"Bullet Resist Shredder","tier":2,"slot":"spirit","cost":1600,"img":"/deadlock-report/img/items/2971868509.webp"},
 "3005970438":{"name":"Escalating Exposure","tier":4,"slot":"spirit","cost":6400,"img":"/deadlock-report/img/items/3005970438.webp"},
 "3028234315":{"name":"Witchmail","tier":4,"slot":"vitality","cost":6400,"img":"/deadlock-report/img/items/3028234315.webp"},
