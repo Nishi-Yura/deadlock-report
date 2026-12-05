@@ -22,5 +22,11 @@
     "event": "Deadlock Night Shift 68",
     "region": "EU",
     "url": "https://edl.gg/events/deadlock-night-shift-68-eu"
+  },
+  {
+    "start": "2026-12-10T00:00:00Z",
+    "event": "Deadlock Night Shift 68",
+    "region": "NA",
+    "url": "https://edl.gg/events/deadlock-night-shift-68-na"
   }
 ]
