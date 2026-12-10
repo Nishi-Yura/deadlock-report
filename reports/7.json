@@ -41,7 +41,7 @@
         2,
         0
       ],
-      "note": "12/8 開催。マッチデータを取れなかったので、勝ち上がりだけ載せる"
+      "note": "12/8 開催。Map 1 は Deadlock API でマッチデータを取れなかったので、Map 2 だけ載せる"
     },
     {
       "region": "NA",
@@ -1429,14 +1429,183 @@
           ]
         }
       ]
+    },
+    {
+      "id": "euq2",
+      "region": "EU",
+      "stage": "予選",
+      "no": 2,
+      "winner": "Buff Enjoyers",
+      "firstPick": "Buff Enjoyers",
+      "duration": "27:10",
+      "matchId": 150976688,
+      "flow": "10分は Lost Whisper が600リード。Buff Enjoyers が 17:21 の Mid-Boss を取って20分に2.38万リード、25:51 の Mid-Boss も取って 27:10 にキル 47-18 で勝った。obikym（Apollo）11/3/11、cosmetical（Drifter）10/5/17。",
+      "teams": [
+        {
+          "name": "Buff Enjoyers",
+          "picks": [
+            "Lady Geist",
+            "Grey Talon",
+            "Doorman",
+            "Mo & Krill",
+            "Drifter",
+            "Apollo"
+          ],
+          "bans": [
+            "Paradox",
+            "Venator",
+            "Abrams"
+          ],
+          "players": [
+            [
+              "hoot",
+              "Doorman",
+              8,
+              3,
+              24,
+              34557,
+              25633,
+              10544
+            ],
+            [
+              "Zerggy",
+              "Lady Geist",
+              4,
+              1,
+              21,
+              42233,
+              31856,
+              29130
+            ],
+            [
+              "lystic",
+              "Mo & Krill",
+              8,
+              4,
+              16,
+              35152,
+              17947,
+              10459
+            ],
+            [
+              "cosmetical",
+              "Drifter",
+              10,
+              5,
+              17,
+              31100,
+              29910,
+              8576
+            ],
+            [
+              "vraic",
+              "Grey Talon",
+              6,
+              2,
+              16,
+              31090,
+              26353,
+              1000
+            ],
+            [
+              "obikym",
+              "Apollo",
+              11,
+              3,
+              11,
+              31713,
+              25010,
+              8488
+            ]
+          ]
+        },
+        {
+          "name": "Lost Whisper",
+          "picks": [
+            "Warden",
+            "Violet",
+            "Mirage",
+            "Solomon",
+            "Haze",
+            "Bebop"
+          ],
+          "bans": [
+            "Lash",
+            "Mina",
+            "Silver"
+          ],
+          "players": [
+            [
+              "saintmxsm",
+              "Bebop",
+              1,
+              9,
+              7,
+              19823,
+              19709,
+              1619
+            ],
+            [
+              "iRezUmi",
+              "Solomon",
+              1,
+              10,
+              5,
+              19770,
+              21393,
+              1775
+            ],
+            [
+              "lorence",
+              "Warden",
+              2,
+              5,
+              2,
+              28390,
+              20697,
+              1897
+            ],
+            [
+              "arzo",
+              "Haze",
+              4,
+              5,
+              4,
+              28616,
+              17370,
+              2378
+            ],
+            [
+              "sai",
+              "Violet",
+              2,
+              11,
+              7,
+              19428,
+              23020,
+              3576
+            ],
+            [
+              "cantsaymeow",
+              "Mirage",
+              8,
+              7,
+              2,
+              25814,
+              19356,
+              5511
+            ]
+          ]
+        }
+      ]
     }
   ],
-  "heroNote": "Seven は5勝0敗、Lady Geist と Mirage は4勝2敗、Rem は3勝1敗。Abrams は1勝6敗、Lash は1勝4敗。Leviathan は決勝の2マップとも1手目に Lady Geist を取った。8マップだけなので、今回の結果として読む。",
-  "banNote": "Solomon は6マップ、Violet と Bebop は5マップで BAN された。Buff Enjoyers は出た3マップすべてで Venator と Paige を BAN した。Cloud9 は決勝の2マップとも Bebop を BAN した。",
+  "heroNote": "Seven は5勝0敗、Lady Geist は5勝2敗、Mirage は4勝3敗、Rem は3勝1敗。Abrams は1勝6敗、Lash は1勝4敗。Leviathan は決勝の2マップとも1手目に Lady Geist を取った。9マップだけなので、今回の結果として読む。",
+  "banNote": "Solomon は6マップ、Violet・Bebop・Mina は5マップで BAN された。Buff Enjoyers は出た4マップすべてで Venator を BAN した。Cloud9 は決勝の2マップとも Bebop を BAN した。",
   "takeaways": [
     {
       "title": "YFP は決勝の2マップとも20分で1万以上負けていて、Mid-Boss を全部取って逆転した",
-      "body": "Map 1 は20分で Cloud9 が1.18万、Map 2 は25分で1.90万リードしていた。YFP は決勝の Mid-Boss 5回をすべて取り、2マップとも39分台で勝った。8マップ全体でも最初の Mid-Boss を取ったチームが7勝1敗（負けたのは予選 Map 2 の New Legacy）。"
+      "body": "Map 1 は20分で Cloud9 が1.18万、Map 2 は25分で1.90万リードしていた。YFP は決勝の Mid-Boss 5回をすべて取り、2マップとも39分台で勝った。9マップ全体でも最初の Mid-Boss を取ったチームが8勝1敗（負けたのは予選 Map 2 の New Legacy）。"
     },
     {
       "title": "Seven は5戦全勝、#67 から7戦負けなし",
@@ -1444,11 +1613,11 @@
     },
     {
       "title": "Solomon が初めて BAN され、6マップで消えた",
-      "body": "これまでのレポート（#65〜#67、APAC #3〜#5）では Solomon の BAN は0回だった。今回は Leviathan・Kastalia・Cloud9・NTMR の4チームが計6マップで BAN した。通ったのは決勝 Map 1 だけで、YFP の Zirbzy が使って勝った（5/1/21）。"
+      "body": "これまでのレポート（#65〜#67、APAC #3〜#5）では Solomon の BAN は0回だった。今回は Leviathan・Kastalia・Cloud9・NTMR の4チームが計6マップで BAN した。通ったのは2マップで、NA 決勝 Map 1 の YFP（Zirbzy 5/1/21）は勝ち、EU 予選 Map 2 の Lost Whisper は負けた。"
     },
     {
-      "title": "Abrams は1勝6敗、Violet は0勝3敗",
-      "body": "Abrams は7マップで使われ、勝ったのは決勝 Map 1 の YFP だけ。Violet は5マップで BAN され、通った3マップ（Buff Enjoyers が決勝で2回、NTMR がチャレンジャーで1回）はすべて負けた。"
+      "title": "Abrams は1勝6敗、Violet は0勝4敗",
+      "body": "Abrams は7マップで使われ、勝ったのは決勝 Map 1 の YFP だけ。Violet は5マップで BAN され、通った4マップ（Buff Enjoyers が EU 決勝で2回、NTMR が NA チャレンジャー、Lost Whisper が EU 予選）はすべて負けた。"
     }
   ],
   "practice": [
