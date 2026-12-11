@@ -1,0 +1,21 @@
+{
+ "title": "Update:December 10, 2026",
+ "url": "https://deadlock.wiki/Update:December_10,_2026",
+ "source": "Source: Holiday Greetings from NYC",
+ "sections": [
+  {
+   "name": "General",
+   "groups": [
+    { "name": "", "lines": ["Winter winds have breezed through Manhattan, bringing a fresh dusting of snow and decorations to the city streets. Head to the Financial District for a festive tree viewing and while you're there take a spin on the always-popular Fairfax Plaza ice skating rink. Between matches, cozy up to the fireplace in the Hideout to stay warm."] },
+    { "name": "Holiday Gifts From Santa", "lines": ["By winning matches during the event window, you'll earn progress towards three commemorative trinkets to display in your Hideout once the event has ended. But no peeking! Your gifts from Santa can't be opened until December 25th.", "Hopefully you've been good this year, as Santa's gifts only come to those who wound up on the Nice List, and those who have been Naughty might find nothing but coal under their tree."] },
+    { "name": "Wait, Has Anyone Seen The Broker?", "lines": ["Walking down Broadway, we've noticed that The Broker's old booth has seen some festive updates, though no one's actually caught a glimpse of him yet... Word on the street is he might make another appearance in the days leading up to Christmas for some holiday fun, until the cops inevitably shut down his stall again.", "This winter event is available in-game now, and will run from Thursday December 10th, 2026 to Tuesday January 12th, 2027. Happy Holidays!"] }
+   ]
+  },
+  {
+   "name": "Undocumented changes",
+   "groups": [
+    { "name": "", "lines": ["Decorated interior of Nightclub building on Hidden King's side on Broadway.", "Added a juggle counter when hitting the ball in the Hideout against a non-floor surface more than 3 consecutive times.", "Rem and his Lil Helpers have received the holiday spirit."] }
+   ]
+  }
+ ]
+}
