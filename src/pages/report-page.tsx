@@ -228,7 +228,8 @@ function FinalBlock({ r, s, onPick }: { r: Report; s: Series; onPick: (mapId: st
         </div>
         <div>
           <div className={cn("font-num text-[22px] leading-tight font-semibold max-sm:text-[18px]", winA && "text-mute")}>{s.teams[1]}</div>
-          <div className="text-[13px] text-mute">キル <span className="num">{ka}-{kb}</span></div>
+          {/* マッチデータのないシリーズ（マップ 0 件）はキルを出さない（0-0 と誤解されるため） */}
+          {maps.length > 0 && <div className="text-[13px] text-mute">キル <span className="num">{ka}-{kb}</span></div>}
         </div>
       </div>
       {s.note && <p className="px-4 pb-3 text-center text-[13px] text-mute">{s.note}</p>}
