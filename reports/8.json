@@ -1,0 +1,614 @@
+{
+  "id": 8,
+  "event": "Deadlock Night Shift APAC #6",
+  "title": "Deadlock Night Shift APAC #6",
+  "date": "2026-12-11",
+  "headline": "Team Focus（旧 PIG8）が予選から5マップ全勝で初優勝。決勝で AUSKR を 2-0",
+  "series": [
+    {
+      "region": "APAC",
+      "teams": [
+        "AUSKR",
+        "Team Focus"
+      ],
+      "score": [
+        0,
+        2
+      ],
+      "note": "Team Focus が初優勝（予選から5マップ全勝）。決勝の2マップは Deadlock API でマッチデータが取れなかったので、マップは載せていない。Map 1 は 43:11（キル 27-30）、Map 2 は 33:57（キル 15-37）。ドラフトは EDL.GG で見られる"
+    },
+    {
+      "region": "APAC",
+      "stage": "チャレンジャー",
+      "teams": [
+        "OT",
+        "Team Focus"
+      ],
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "region": "APAC",
+      "stage": "予選",
+      "date": "2026-12-09",
+      "teams": [
+        "Glorp Stone",
+        "Team Focus"
+      ],
+      "score": [
+        0,
+        2
+      ],
+      "note": "12/9 開催。APAC #5 の予選で 1-2 で負けた相手に勝ち返した"
+    }
+  ],
+  "maps": [
+    {
+      "id": "apacq1",
+      "region": "APAC",
+      "stage": "予選",
+      "no": 1,
+      "winner": "Team Focus",
+      "firstPick": "Glorp Stone",
+      "duration": "30:28",
+      "matchId": 151298545,
+      "flow": "Glorp Stone が10分で1,600リードし、18:29 に最初の Mid-Boss もとった。Team Focus は20分で1.34万リードに返し、25:42 の Mid-Boss のあと 30:28 にキル 45-20 で勝利。toketeshimae（Paradox）10/1/25、Just（Abrams）12/3/20。",
+      "teams": [
+        {
+          "name": "Glorp Stone",
+          "picks": [
+            "Pocket",
+            "Lash",
+            "Billy",
+            "Silver",
+            "Holliday",
+            "Graves"
+          ],
+          "bans": [
+            "Violet",
+            "Mina",
+            "Doorman"
+          ],
+          "players": [
+            [
+              "Cakef",
+              "Pocket",
+              1,
+              6,
+              7,
+              33951,
+              24240,
+              1944
+            ],
+            [
+              "DiscoVirtuoso",
+              "Lash",
+              7,
+              6,
+              5,
+              29961,
+              22346,
+              6859
+            ],
+            [
+              "Jai_Stacked",
+              "Billy",
+              1,
+              10,
+              8,
+              30580,
+              15038,
+              4984
+            ],
+            [
+              "Sheep",
+              "Silver",
+              8,
+              6,
+              6,
+              29873,
+              25128,
+              6507
+            ],
+            [
+              "tirath",
+              "Holliday",
+              3,
+              8,
+              10,
+              29167,
+              20101,
+              2317
+            ],
+            [
+              "Shiliu88",
+              "Graves",
+              0,
+              9,
+              6,
+              28112,
+              22031,
+              4534
+            ]
+          ]
+        },
+        {
+          "name": "Team Focus",
+          "picks": [
+            "Lady Geist",
+            "Abrams",
+            "Paradox",
+            "Haze",
+            "Mirage",
+            "Baba"
+          ],
+          "bans": [
+            "Venator",
+            "Warden",
+            "Paige"
+          ],
+          "players": [
+            [
+              "Cfk1234",
+              "Lady Geist",
+              6,
+              3,
+              17,
+              41917,
+              28838,
+              25776
+            ],
+            [
+              "Just",
+              "Abrams",
+              12,
+              3,
+              20,
+              45093,
+              34338,
+              12354
+            ],
+            [
+              "toketeshimae",
+              "Paradox",
+              10,
+              1,
+              25,
+              39260,
+              33384,
+              10823
+            ],
+            [
+              "FONO",
+              "Haze",
+              4,
+              4,
+              21,
+              35928,
+              24950,
+              5779
+            ],
+            [
+              "SUNDAYY",
+              "Mirage",
+              5,
+              4,
+              21,
+              36074,
+              23504,
+              8160
+            ],
+            [
+              "Egg Man",
+              "Baba",
+              8,
+              5,
+              23,
+              37464,
+              23445,
+              5170
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apacq2",
+      "region": "APAC",
+      "stage": "予選",
+      "no": 2,
+      "winner": "Team Focus",
+      "firstPick": "Glorp Stone",
+      "duration": "29:30",
+      "matchId": 151310592,
+      "flow": "10分は Glorp Stone が3,100リード。Team Focus が 18:56 と 26:18 の Mid-Boss を両方とり、20分で6,600リード、29:30 にキル 47-23 で勝利。SUNDAYY（Calico）13/5/23、FONO（Lash）10/1/15。",
+      "teams": [
+        {
+          "name": "Glorp Stone",
+          "picks": [
+            "Venator",
+            "Abrams",
+            "Paradox",
+            "Pocket",
+            "Celeste",
+            "Nurse Harrow"
+          ],
+          "bans": [
+            "Mina",
+            "Violet",
+            "Haze"
+          ],
+          "players": [
+            [
+              "Shiliu88",
+              "Venator",
+              3,
+              8,
+              7,
+              27260,
+              22876,
+              2064
+            ],
+            [
+              "Jai_Stacked",
+              "Abrams",
+              4,
+              10,
+              10,
+              23637,
+              24099,
+              8069
+            ],
+            [
+              "tirath",
+              "Paradox",
+              6,
+              9,
+              7,
+              25858,
+              28134,
+              1551
+            ],
+            [
+              "Cakef",
+              "Pocket",
+              4,
+              5,
+              8,
+              29728,
+              35165,
+              1358
+            ],
+            [
+              "DiscoVirtuoso",
+              "Celeste",
+              4,
+              8,
+              5,
+              28252,
+              42259,
+              10557
+            ],
+            [
+              "Sheep",
+              "Nurse Harrow",
+              2,
+              7,
+              11,
+              23140,
+              5308,
+              20708
+            ]
+          ]
+        },
+        {
+          "name": "Team Focus",
+          "picks": [
+            "Lady Geist",
+            "Lash",
+            "Billy",
+            "Paige",
+            "Holliday",
+            "Calico"
+          ],
+          "bans": [
+            "Warden",
+            "Silver",
+            "Viscous"
+          ],
+          "players": [
+            [
+              "Cfk1234",
+              "Lady Geist",
+              6,
+              4,
+              20,
+              39337,
+              32691,
+              31631
+            ],
+            [
+              "FONO",
+              "Lash",
+              10,
+              1,
+              15,
+              37826,
+              41239,
+              18887
+            ],
+            [
+              "Just",
+              "Billy",
+              8,
+              4,
+              21,
+              39512,
+              35755,
+              11291
+            ],
+            [
+              "Egg Man",
+              "Paige",
+              4,
+              4,
+              19,
+              29556,
+              21238,
+              5627
+            ],
+            [
+              "toketeshimae",
+              "Holliday",
+              6,
+              5,
+              18,
+              31126,
+              21725,
+              3989
+            ],
+            [
+              "SUNDAYY",
+              "Calico",
+              13,
+              5,
+              23,
+              35452,
+              34673,
+              10321
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apacc1",
+      "region": "APAC",
+      "stage": "チャレンジャー",
+      "no": 1,
+      "winner": "Team Focus",
+      "firstPick": "OT",
+      "duration": "36:38",
+      "matchId": 152306952,
+      "flow": "10分は Team Focus が700リード、20分は OT が1,800リードとほぼ互角。Team Focus が 21:19・28:32・35:54 の Mid-Boss を3回ともとり、36:38 にキル 40-20 で勝利。Just（Abrams）14/3/18、Cfk1234（Warden）11/1/19。",
+      "teams": [
+        {
+          "name": "OT",
+          "picks": [
+            "Lash",
+            "Venator",
+            "Billy",
+            "Pocket",
+            "Doorman",
+            "Solomon"
+          ],
+          "bans": [
+            "Lady Geist",
+            "Baba",
+            "Shiv"
+          ],
+          "players": [
+            [
+              "bubsdoge",
+              "Lash",
+              1,
+              6,
+              3,
+              37287,
+              22742,
+              11437
+            ],
+            [
+              "fletch",
+              "Venator",
+              4,
+              10,
+              9,
+              33722,
+              27588,
+              2433
+            ],
+            [
+              "Adam",
+              "Billy",
+              8,
+              6,
+              8,
+              33215,
+              27785,
+              6814
+            ],
+            [
+              "sire",
+              "Pocket",
+              4,
+              7,
+              3,
+              42421,
+              45722,
+              2641
+            ],
+            [
+              "ARandomDeadDude",
+              "Doorman",
+              1,
+              8,
+              8,
+              32408,
+              12397,
+              4547
+            ],
+            [
+              "nicoos",
+              "Solomon",
+              2,
+              3,
+              13,
+              35089,
+              48430,
+              0
+            ]
+          ]
+        },
+        {
+          "name": "Team Focus",
+          "picks": [
+            "Warden",
+            "Abrams",
+            "Paige",
+            "Paradox",
+            "Haze",
+            "Mirage"
+          ],
+          "bans": [
+            "Mina",
+            "Violet",
+            "Rem"
+          ],
+          "players": [
+            [
+              "Cfk1234",
+              "Warden",
+              11,
+              1,
+              19,
+              49766,
+              46706,
+              16250
+            ],
+            [
+              "Just",
+              "Abrams",
+              14,
+              3,
+              18,
+              47681,
+              45475,
+              17670
+            ],
+            [
+              "Egg Man",
+              "Paige",
+              1,
+              1,
+              26,
+              42398,
+              32979,
+              6614
+            ],
+            [
+              "toketeshimae",
+              "Paradox",
+              3,
+              5,
+              24,
+              42210,
+              41581,
+              5889
+            ],
+            [
+              "FONO",
+              "Haze",
+              7,
+              8,
+              18,
+              42150,
+              34258,
+              14420
+            ],
+            [
+              "SUNDAYY",
+              "Mirage",
+              4,
+              2,
+              21,
+              41453,
+              24525,
+              8579
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "heroNote": "Team Focus は5マップで15体を使い、Mirage が3勝0敗、Paige と Abrams が3勝1敗（負けはどちらも相手側）。Lady Geist は Team Focus が出した2マップで2勝し、残りの3マップは相手が BAN した。Pocket・Billy・Venator は1勝3敗。決勝2マップは EDL.GG のドラフトから数えた（Deadlock API のデータがない）。5マップだけなので、今回の結果として読む。",
+  "banNote": "Mina は5マップすべてで BAN された（Team Focus が3回、Glorp Stone が2回）。Violet は4マップ、Lady Geist と Haze は3マップ。AUSKR は決勝2マップとも Lady Geist と Haze を BAN した。",
+  "takeaways": [
+    {
+      "title": "Team Focus は予選から5マップ全勝で初優勝",
+      "body": "予選 Glorp Stone 2-0、チャレンジャー OT 1-0、決勝 AUSKR 2-0。PIG8 の名前だった APAC #3 はチャレンジャー負け、#5 は予選で Glorp Stone に 1-2 だった。APAC の優勝は #3・#5 の AUSKR、#4 の OT に続いて3チーム目。"
+    },
+    {
+      "title": "API で見られる3マップは、Mid-Boss 7回のうち6回を Team Focus がとった",
+      "body": "とれなかったのは予選 Map 1 の最初の1回（18:29、Glorp Stone）だけ。チャレンジャーは20分で OT が1,800リードしていたが、Mid-Boss 3回をすべてとって逆転した。"
+    },
+    {
+      "title": "Mina は5マップすべてで BAN",
+      "body": "Team Focus は予選のあとチャレンジャーと決勝2マップで、最初の BAN を毎回 Mina に使った。予選は Glorp Stone が2マップとも BAN した。APAC #5 では6マップ中5マップで BAN されていた。"
+    },
+    {
+      "title": "Warden は決勝の2マップとも最初の3ピックに入った",
+      "body": "Map 1 は AUSKR が全体1番目にとって負け、Map 2 は Team Focus が自分たちの1番目（全体2番目）にとって勝った。チャレンジャーでも Team Focus が自分たちの1番目にとり、Cfk1234 が 11/1/19。APAC #4・#5 で1勝6敗だった Warden は、今回2勝1敗。"
+    }
+  ],
+  "practice": [
+    "Mid-Boss をとったチームの勝ち負け",
+    "最初の BAN にどのヒーローを使うか"
+  ],
+  "sources": [
+    {
+      "label": "Deadlock API（マッチデータ）",
+      "url": "https://api.deadlock-api.com/"
+    },
+    {
+      "label": "Night Shift APAC #06 配信アーカイブ（YouTube）",
+      "url": "https://www.youtube.com/watch?v=imZKMG9YMvk"
+    },
+    {
+      "label": "Deadlock Night Shift 6 APAC（EDL.GG、ドラフト含む）",
+      "url": "https://edl.gg/events/deadlock-night-shift-6-apac"
+    },
+    {
+      "label": "APAC 決勝シリーズ（EDL.GG）",
+      "url": "https://edl.gg/events/deadlock-night-shift-6-apac/series/grand-final-1-deadlock-night-shift-6-apac-template-grand-final"
+    },
+    {
+      "label": "APAC チャレンジャーシリーズ（EDL.GG）",
+      "url": "https://edl.gg/events/deadlock-night-shift-6-apac/series/challenger-1-deadlock-night-shift-6-apac-template-challenger"
+    },
+    {
+      "label": "APAC 予選シリーズ（EDL.GG）",
+      "url": "https://edl.gg/events/deadlock-night-shift-6-apac/series/qualifier-1-deadlock-night-shift-6-apac-series-1"
+    },
+    {
+      "label": "12/10 アップデートまとめ",
+      "url": "https://nishi-yura.github.io/deadlock-report/patch/2026-12-10/"
+    },
+    {
+      "label": "Deadlock Night Shift APAC #5 のレポート",
+      "url": "https://nishi-yura.github.io/deadlock-report/6/"
+    }
+  ]
+}
