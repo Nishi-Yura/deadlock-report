@@ -34,5 +34,17 @@
     "event": "Deadlock Night Shift 6",
     "region": "APAC",
     "url": "https://edl.gg/events/deadlock-night-shift-6-apac"
+  },
+  {
+    "start": "2026-12-16T21:00:00Z",
+    "event": "Deadlock Night Shift 69",
+    "region": "EU",
+    "url": "https://edl.gg/events/deadlock-night-shift-69-eu"
+  },
+  {
+    "start": "2026-12-17T00:00:00Z",
+    "event": "Deadlock Night Shift 69",
+    "region": "NA",
+    "url": "https://edl.gg/events/deadlock-night-shift-69-na"
   }
 ]
