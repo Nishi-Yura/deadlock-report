@@ -1,0 +1,1474 @@
+{
+  "id": 9,
+  "event": "Deadlock Night Shift #69",
+  "title": "Deadlock Night Shift #69",
+  "date": "2026-12-16",
+  "headline": "Cloud9 がチャレンジャーから勝ち上がり、YFP を 17:01 と 19:50 で倒して王座を取り返した。EU は Leviathan が5連覇",
+  "series": [
+    {
+      "region": "EU",
+      "teams": [
+        "Leviathan",
+        "Buff Enjoyers"
+      ],
+      "score": [
+        2,
+        0
+      ],
+      "note": "Leviathan が優勝（5連覇）。MVP は together"
+    },
+    {
+      "region": "EU",
+      "stage": "チャレンジャー",
+      "teams": [
+        "Kastalia",
+        "Buff Enjoyers"
+      ],
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "region": "NA",
+      "teams": [
+        "YFP",
+        "Cloud9"
+      ],
+      "score": [
+        0,
+        2
+      ],
+      "note": "Cloud9 が優勝（#68 で止まった王座を取り返した）。MVP は Saiah"
+    },
+    {
+      "region": "NA",
+      "stage": "チャレンジャー",
+      "teams": [
+        "New Legacy",
+        "Cloud9"
+      ],
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "region": "NA",
+      "stage": "予選",
+      "teams": [
+        "FPS Lounge",
+        "New Legacy"
+      ],
+      "score": [
+        0,
+        2
+      ],
+      "date": "2026-12-14"
+    }
+  ],
+  "maps": [
+    {
+      "id": "eu1",
+      "region": "EU",
+      "no": 1,
+      "winner": "Leviathan",
+      "firstPick": "Leviathan",
+      "duration": "25:01",
+      "matchId": 155582309,
+      "flow": "Leviathan が10分で3,200、20分で1.86万リード。21:11 の Mid-Boss を取り、25:01 にキル 41-15 で勝った。empty dreams（Pocket）11/1/15、sanya_sniper（Lady Geist）10/1/10。",
+      "teams": [
+        {
+          "name": "Leviathan",
+          "picks": [
+            "Paradox",
+            "Lady Geist",
+            "Pocket",
+            "Violet",
+            "Billy",
+            "Rem"
+          ],
+          "bans": [
+            "Doorman",
+            "Solomon",
+            "Warden"
+          ],
+          "players": [
+            [
+              "together",
+              "Paradox",
+              6,
+              4,
+              16,
+              25060,
+              29842,
+              2458
+            ],
+            [
+              "Sanya_sniper",
+              "Lady Geist",
+              10,
+              1,
+              10,
+              37366,
+              25283,
+              23124
+            ],
+            [
+              "empty dreams",
+              "Pocket",
+              11,
+              1,
+              15,
+              32724,
+              35028,
+              2672
+            ],
+            [
+              "ABL",
+              "Violet",
+              4,
+              4,
+              27,
+              26560,
+              29770,
+              5685
+            ],
+            [
+              "overseas",
+              "Billy",
+              9,
+              2,
+              18,
+              25521,
+              22131,
+              4326
+            ],
+            [
+              "saintmxsm",
+              "Rem",
+              1,
+              3,
+              19,
+              25134,
+              8696,
+              29786
+            ]
+          ]
+        },
+        {
+          "name": "Buff Enjoyers",
+          "picks": [
+            "Mina",
+            "Mirage",
+            "Mo & Krill",
+            "Paige",
+            "Holliday",
+            "Grey Talon"
+          ],
+          "bans": [
+            "Lash",
+            "Venator",
+            "Abrams"
+          ],
+          "players": [
+            [
+              "Zerggy",
+              "Mina",
+              1,
+              3,
+              7,
+              26484,
+              26991,
+              9406
+            ],
+            [
+              "obikym",
+              "Mirage",
+              2,
+              10,
+              2,
+              18513,
+              12439,
+              4904
+            ],
+            [
+              "lystic",
+              "Mo & Krill",
+              1,
+              9,
+              6,
+              18248,
+              10160,
+              7858
+            ],
+            [
+              "hoot",
+              "Paige",
+              2,
+              3,
+              6,
+              21651,
+              21305,
+              1480
+            ],
+            [
+              "vraic",
+              "Holliday",
+              2,
+              8,
+              5,
+              19637,
+              17760,
+              2270
+            ],
+            [
+              "cosmetical",
+              "Grey Talon",
+              7,
+              8,
+              5,
+              18820,
+              20743,
+              1362
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eu2",
+      "region": "EU",
+      "no": 2,
+      "winner": "Leviathan",
+      "firstPick": "Leviathan",
+      "duration": "36:27",
+      "matchId": 155605424,
+      "flow": "20分まで差は1,000以内。21:06 の Mid-Boss は Buff Enjoyers が取ったが、28:18 の2回目を Leviathan が取り、36:27 にキル 42-38 で勝った。together（Violet）14/8/14。",
+      "teams": [
+        {
+          "name": "Leviathan",
+          "picks": [
+            "Lady Geist",
+            "Paradox",
+            "Pocket",
+            "Violet",
+            "Mo & Krill",
+            "Silver"
+          ],
+          "bans": [
+            "Doorman",
+            "Solomon",
+            "Grey Talon"
+          ],
+          "players": [
+            [
+              "Sanya_sniper",
+              "Lady Geist",
+              6,
+              4,
+              16,
+              43635,
+              48102,
+              41144
+            ],
+            [
+              "ABL",
+              "Paradox",
+              7,
+              12,
+              13,
+              36826,
+              40430,
+              2302
+            ],
+            [
+              "empty dreams",
+              "Pocket",
+              6,
+              1,
+              12,
+              49312,
+              39488,
+              4205
+            ],
+            [
+              "saintmxsm",
+              "Violet",
+              3,
+              8,
+              18,
+              33576,
+              21305,
+              1708
+            ],
+            [
+              "overseas",
+              "Mo & Krill",
+              6,
+              5,
+              17,
+              37531,
+              27016,
+              15838
+            ],
+            [
+              "together",
+              "Silver",
+              14,
+              8,
+              14,
+              51114,
+              52498,
+              16171
+            ]
+          ]
+        },
+        {
+          "name": "Buff Enjoyers",
+          "picks": [
+            "Mina",
+            "Mirage",
+            "Abrams",
+            "Paige",
+            "Warden",
+            "Holliday"
+          ],
+          "bans": [
+            "Lash",
+            "Venator",
+            "Rem"
+          ],
+          "players": [
+            [
+              "Zerggy",
+              "Mina",
+              10,
+              4,
+              8,
+              45824,
+              47244,
+              15516
+            ],
+            [
+              "obikym",
+              "Mirage",
+              8,
+              11,
+              13,
+              35688,
+              28194,
+              9012
+            ],
+            [
+              "lystic",
+              "Abrams",
+              4,
+              9,
+              11,
+              32002,
+              23790,
+              9682
+            ],
+            [
+              "hoot",
+              "Paige",
+              8,
+              5,
+              16,
+              32651,
+              36000,
+              4067
+            ],
+            [
+              "cosmetical",
+              "Warden",
+              4,
+              3,
+              20,
+              39560,
+              48249,
+              16750
+            ],
+            [
+              "vraic",
+              "Holliday",
+              4,
+              10,
+              14,
+              33975,
+              29473,
+              6049
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "euc1",
+      "region": "EU",
+      "stage": "チャレンジャー",
+      "no": 1,
+      "winner": "Buff Enjoyers",
+      "firstPick": "Buff Enjoyers",
+      "duration": "34:47",
+      "matchId": 155550974,
+      "flow": "10分は Kastalia が1,400リード。Buff Enjoyers が20分で1.77万まで逆転し、Mid-Boss を3回とも取って 34:47 に勝った。Zerggy（Mina）12/0/10。",
+      "teams": [
+        {
+          "name": "Buff Enjoyers",
+          "picks": [
+            "Mina",
+            "Paradox",
+            "Mo & Krill",
+            "Paige",
+            "Warden",
+            "Mirage"
+          ],
+          "bans": [
+            "Lash",
+            "Venator",
+            "Rem"
+          ],
+          "players": [
+            [
+              "Zerggy",
+              "Mina",
+              12,
+              0,
+              10,
+              53035,
+              42948,
+              23473
+            ],
+            [
+              "vraic",
+              "Paradox",
+              4,
+              4,
+              20,
+              36561,
+              39604,
+              2210
+            ],
+            [
+              "lystic",
+              "Mo & Krill",
+              1,
+              5,
+              16,
+              34159,
+              17667,
+              11301
+            ],
+            [
+              "hoot",
+              "Paige",
+              3,
+              4,
+              19,
+              35791,
+              23000,
+              4454
+            ],
+            [
+              "cosmetical",
+              "Warden",
+              9,
+              0,
+              7,
+              48760,
+              37575,
+              11691
+            ],
+            [
+              "obikym",
+              "Mirage",
+              2,
+              3,
+              15,
+              43445,
+              34599,
+              10976
+            ]
+          ]
+        },
+        {
+          "name": "Kastalia",
+          "picks": [
+            "Lady Geist",
+            "Abrams",
+            "Grey Talon",
+            "Silver",
+            "Seven",
+            "Dynamo"
+          ],
+          "bans": [
+            "Pocket",
+            "Doorman",
+            "Solomon"
+          ],
+          "players": [
+            [
+              "oses",
+              "Lady Geist",
+              1,
+              6,
+              5,
+              37921,
+              39806,
+              34344
+            ],
+            [
+              "kapten",
+              "Abrams",
+              6,
+              8,
+              5,
+              28230,
+              18068,
+              6353
+            ],
+            [
+              "Reyache",
+              "Grey Talon",
+              4,
+              4,
+              5,
+              35491,
+              30172,
+              1202
+            ],
+            [
+              "zxcbobi",
+              "Silver",
+              2,
+              6,
+              9,
+              27480,
+              17865,
+              3861
+            ],
+            [
+              "Tas",
+              "Seven",
+              1,
+              1,
+              7,
+              44449,
+              28998,
+              4184
+            ],
+            [
+              "balaclava",
+              "Dynamo",
+              2,
+              6,
+              5,
+              29354,
+              17054,
+              10052
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "na1",
+      "region": "NA",
+      "no": 1,
+      "winner": "Cloud9",
+      "firstPick": "YFP",
+      "duration": "17:01",
+      "matchId": 155670384,
+      "flow": "Cloud9 が10分で5,350リード。14:12 の Mid-Boss を取り、17:01 にキル 28-6 で勝った。これまでのレポートで一番短いマップ。Lomein 15/0/4、Saiah（Nurse Harrow）0/0/19。",
+      "teams": [
+        {
+          "name": "YFP",
+          "picks": [
+            "Lady Geist",
+            "Venator",
+            "Mirage",
+            "Abrams",
+            "Paradox",
+            "Rem"
+          ],
+          "bans": [
+            "Dynamo",
+            "Solomon",
+            "Lash"
+          ],
+          "players": [
+            [
+              "Lefaa",
+              "Lady Geist",
+              1,
+              2,
+              0,
+              14556,
+              13348,
+              3257
+            ],
+            [
+              "rocaine",
+              "Venator",
+              1,
+              5,
+              1,
+              14879,
+              11005,
+              1117
+            ],
+            [
+              "Braeden",
+              "Mirage",
+              2,
+              6,
+              3,
+              12078,
+              11285,
+              3090
+            ],
+            [
+              "Calc",
+              "Abrams",
+              0,
+              4,
+              1,
+              13083,
+              4763,
+              2583
+            ],
+            [
+              "Goober",
+              "Paradox",
+              2,
+              6,
+              2,
+              12750,
+              8877,
+              900
+            ],
+            [
+              "Zirbzy",
+              "Rem",
+              0,
+              5,
+              3,
+              11495,
+              3644,
+              6508
+            ]
+          ]
+        },
+        {
+          "name": "Cloud9",
+          "picks": [
+            "Holliday",
+            "Apollo",
+            "Nurse Harrow",
+            "Shiv",
+            "Seven",
+            "Pocket"
+          ],
+          "bans": [
+            "Violet",
+            "Warden",
+            "Silver"
+          ],
+          "players": [
+            [
+              "Zeno",
+              "Holliday",
+              5,
+              0,
+              8,
+              23035,
+              19242,
+              1694
+            ],
+            [
+              "average",
+              "Apollo",
+              1,
+              4,
+              7,
+              20085,
+              14260,
+              2838
+            ],
+            [
+              "Saiah",
+              "Nurse Harrow",
+              0,
+              0,
+              19,
+              17174,
+              4542,
+              25724
+            ],
+            [
+              "Lomein",
+              "Shiv",
+              15,
+              0,
+              4,
+              24029,
+              18088,
+              1766
+            ],
+            [
+              "JonJon",
+              "Seven",
+              4,
+              0,
+              11,
+              23759,
+              15358,
+              2782
+            ],
+            [
+              "League",
+              "Pocket",
+              3,
+              2,
+              8,
+              21557,
+              13836,
+              846
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "na2",
+      "region": "NA",
+      "no": 2,
+      "winner": "Cloud9",
+      "firstPick": "YFP",
+      "duration": "19:50",
+      "matchId": 155691241,
+      "flow": "Cloud9 が10分で1.05万リード。15:21 の Mid-Boss を取り、19:50 にキル 43-13 で勝った。Zeno（Holliday）13/0/14。",
+      "teams": [
+        {
+          "name": "YFP",
+          "picks": [
+            "Lady Geist",
+            "Venator",
+            "Mirage",
+            "Abrams",
+            "Paradox",
+            "Rem"
+          ],
+          "bans": [
+            "Dynamo",
+            "Solomon",
+            "Shiv"
+          ],
+          "players": [
+            [
+              "Lefaa",
+              "Lady Geist",
+              0,
+              7,
+              3,
+              20049,
+              23073,
+              10294
+            ],
+            [
+              "rocaine",
+              "Venator",
+              8,
+              11,
+              4,
+              17404,
+              24172,
+              2138
+            ],
+            [
+              "Braeden",
+              "Mirage",
+              0,
+              5,
+              7,
+              18397,
+              9535,
+              5096
+            ],
+            [
+              "Calc",
+              "Abrams",
+              3,
+              8,
+              4,
+              15841,
+              9452,
+              3459
+            ],
+            [
+              "Goober",
+              "Paradox",
+              1,
+              7,
+              3,
+              15501,
+              19398,
+              990
+            ],
+            [
+              "Zirbzy",
+              "Rem",
+              1,
+              5,
+              6,
+              16833,
+              6967,
+              9669
+            ]
+          ]
+        },
+        {
+          "name": "Cloud9",
+          "picks": [
+            "Holliday",
+            "Apollo",
+            "Nurse Harrow",
+            "Seven",
+            "Lash",
+            "Mo & Krill"
+          ],
+          "bans": [
+            "Violet",
+            "Warden",
+            "Silver"
+          ],
+          "players": [
+            [
+              "Zeno",
+              "Holliday",
+              13,
+              0,
+              14,
+              28434,
+              30937,
+              1742
+            ],
+            [
+              "average",
+              "Apollo",
+              9,
+              5,
+              12,
+              20893,
+              20611,
+              2993
+            ],
+            [
+              "Saiah",
+              "Nurse Harrow",
+              2,
+              4,
+              23,
+              18054,
+              5273,
+              31654
+            ],
+            [
+              "JonJon",
+              "Seven",
+              5,
+              2,
+              11,
+              26756,
+              19564,
+              3709
+            ],
+            [
+              "League",
+              "Lash",
+              7,
+              0,
+              11,
+              28871,
+              19352,
+              7085
+            ],
+            [
+              "Lomein",
+              "Mo & Krill",
+              7,
+              2,
+              28,
+              24978,
+              20870,
+              8366
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nac1",
+      "region": "NA",
+      "stage": "チャレンジャー",
+      "no": 1,
+      "winner": "Cloud9",
+      "firstPick": "Cloud9",
+      "duration": "34:16",
+      "matchId": 155639809,
+      "flow": "Cloud9 が10分で2,300、20分で1.46万リード。Mid-Boss を2回とも取り、34:16 にキル 30-14 で勝った。JonJon（Warden）3/0/17、average 11/3/14。",
+      "teams": [
+        {
+          "name": "Cloud9",
+          "picks": [
+            "Warden",
+            "Apollo",
+            "Lady Geist",
+            "Solomon",
+            "Mirage",
+            "Mo & Krill"
+          ],
+          "bans": [
+            "Violet",
+            "Shiv",
+            "Nurse Harrow"
+          ],
+          "players": [
+            [
+              "JonJon",
+              "Warden",
+              3,
+              0,
+              17,
+              40836,
+              27502,
+              6797
+            ],
+            [
+              "Zeno",
+              "Apollo",
+              5,
+              3,
+              8,
+              42572,
+              33007,
+              10597
+            ],
+            [
+              "League",
+              "Lady Geist",
+              4,
+              2,
+              13,
+              47988,
+              33322,
+              34546
+            ],
+            [
+              "Saiah",
+              "Solomon",
+              2,
+              3,
+              14,
+              35886,
+              28826,
+              3655
+            ],
+            [
+              "average",
+              "Mirage",
+              11,
+              3,
+              14,
+              43309,
+              25288,
+              6910
+            ],
+            [
+              "Lomein",
+              "Mo & Krill",
+              5,
+              3,
+              17,
+              40999,
+              21917,
+              13572
+            ]
+          ]
+        },
+        {
+          "name": "New Legacy",
+          "picks": [
+            "Bebop",
+            "Venator",
+            "Pocket",
+            "Abrams",
+            "Lash",
+            "Rem"
+          ],
+          "bans": [
+            "Paradox",
+            "Holliday",
+            "Dynamo"
+          ],
+          "players": [
+            [
+              "recon",
+              "Bebop",
+              4,
+              2,
+              5,
+              33228,
+              26649,
+              3266
+            ],
+            [
+              "LordNM",
+              "Venator",
+              1,
+              12,
+              5,
+              29454,
+              25994,
+              1198
+            ],
+            [
+              "dew",
+              "Pocket",
+              2,
+              3,
+              4,
+              46572,
+              50851,
+              5083
+            ],
+            [
+              "eido",
+              "Abrams",
+              2,
+              5,
+              8,
+              29929,
+              10708,
+              9823
+            ],
+            [
+              "Parzelion",
+              "Lash",
+              2,
+              6,
+              7,
+              33150,
+              22889,
+              10630
+            ],
+            [
+              "Konr",
+              "Rem",
+              3,
+              2,
+              8,
+              30915,
+              15833,
+              22934
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naq1",
+      "region": "NA",
+      "stage": "予選",
+      "no": 1,
+      "winner": "New Legacy",
+      "firstPick": "New Legacy",
+      "duration": "26:22",
+      "matchId": 153982009,
+      "flow": "10分の差は238。New Legacy が20分で2.36万まで広げ、Mid-Boss を2回とも取って 26:22 にキル 40-11 で勝った。Parzelion（Lady Geist）5/1/21。",
+      "teams": [
+        {
+          "name": "New Legacy",
+          "picks": [
+            "Venator",
+            "Lady Geist",
+            "Shiv",
+            "Mina",
+            "Abrams",
+            "Rem"
+          ],
+          "bans": [
+            "Holliday",
+            "Mirage",
+            "Pocket"
+          ],
+          "players": [
+            [
+              "recon",
+              "Venator",
+              5,
+              0,
+              18,
+              31752,
+              16694,
+              0
+            ],
+            [
+              "Parzelion",
+              "Lady Geist",
+              5,
+              1,
+              21,
+              34100,
+              23964,
+              22881
+            ],
+            [
+              "dew",
+              "Shiv",
+              11,
+              3,
+              17,
+              33621,
+              40263,
+              6589
+            ],
+            [
+              "LordNM",
+              "Mina",
+              10,
+              5,
+              8,
+              38311,
+              29295,
+              6609
+            ],
+            [
+              "eido",
+              "Abrams",
+              7,
+              1,
+              16,
+              32547,
+              16243,
+              7839
+            ],
+            [
+              "Konr",
+              "Rem",
+              2,
+              1,
+              19,
+              32548,
+              10177,
+              26583
+            ]
+          ]
+        },
+        {
+          "name": "FPS Lounge",
+          "picks": [
+            "Warden",
+            "Silver",
+            "Bebop",
+            "Drifter",
+            "Paige",
+            "Vyper"
+          ],
+          "bans": [
+            "Paradox",
+            "Violet",
+            "Apollo"
+          ],
+          "players": [
+            [
+              "Benas",
+              "Warden",
+              0,
+              5,
+              3,
+              24609,
+              16243,
+              2041
+            ],
+            [
+              "Window",
+              "Silver",
+              4,
+              9,
+              2,
+              19373,
+              18229,
+              3073
+            ],
+            [
+              "lavabolt",
+              "Bebop",
+              5,
+              7,
+              1,
+              18376,
+              16528,
+              1005
+            ],
+            [
+              "Hexxi",
+              "Drifter",
+              0,
+              4,
+              3,
+              24785,
+              18926,
+              1979
+            ],
+            [
+              "LGTK",
+              "Paige",
+              1,
+              8,
+              3,
+              18830,
+              12053,
+              775
+            ],
+            [
+              "Waige",
+              "Vyper",
+              1,
+              7,
+              2,
+              23257,
+              12549,
+              1715
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "naq2",
+      "region": "NA",
+      "stage": "予選",
+      "no": 2,
+      "winner": "New Legacy",
+      "firstPick": "New Legacy",
+      "duration": "33:57",
+      "matchId": 154009325,
+      "flow": "20分は FPS Lounge が4,500リードし、23:29 の Mid-Boss も取った。New Legacy が 31:09 の2回目を取って逆転し、33:57 にキル 34-19 で勝った。eido（Rat King）3/1/14。",
+      "teams": [
+        {
+          "name": "New Legacy",
+          "picks": [
+            "Mirage",
+            "Lady Geist",
+            "Silver",
+            "Solomon",
+            "Lash",
+            "Rat King"
+          ],
+          "bans": [
+            "Holliday",
+            "Paradox",
+            "Abrams"
+          ],
+          "players": [
+            [
+              "recon",
+              "Mirage",
+              9,
+              2,
+              11,
+              45550,
+              36838,
+              10401
+            ],
+            [
+              "dew",
+              "Lady Geist",
+              3,
+              4,
+              17,
+              44386,
+              52234,
+              28508
+            ],
+            [
+              "LordNM",
+              "Silver",
+              7,
+              5,
+              17,
+              34576,
+              37530,
+              14321
+            ],
+            [
+              "Konr",
+              "Solomon",
+              4,
+              4,
+              14,
+              37162,
+              21218,
+              5500
+            ],
+            [
+              "Parzelion",
+              "Lash",
+              8,
+              3,
+              16,
+              35219,
+              37520,
+              16049
+            ],
+            [
+              "eido",
+              "Rat King",
+              3,
+              1,
+              14,
+              37509,
+              29283,
+              4776
+            ]
+          ]
+        },
+        {
+          "name": "FPS Lounge",
+          "picks": [
+            "Warden",
+            "Venator",
+            "Bebop",
+            "Apollo",
+            "Billy",
+            "Deadman Danny"
+          ],
+          "bans": [
+            "Violet",
+            "Shiv",
+            "Mina"
+          ],
+          "players": [
+            [
+              "Benas",
+              "Warden",
+              4,
+              4,
+              10,
+              38052,
+              34826,
+              14502
+            ],
+            [
+              "Waige",
+              "Venator",
+              2,
+              5,
+              4,
+              43517,
+              25636,
+              2906
+            ],
+            [
+              "LGTK",
+              "Bebop",
+              3,
+              9,
+              8,
+              30384,
+              17745,
+              4680
+            ],
+            [
+              "Hexxi",
+              "Apollo",
+              1,
+              7,
+              8,
+              30182,
+              21870,
+              8202
+            ],
+            [
+              "Window",
+              "Billy",
+              3,
+              5,
+              10,
+              29213,
+              18648,
+              7439
+            ],
+            [
+              "lavabolt",
+              "Deadman Danny",
+              6,
+              5,
+              8,
+              32060,
+              37096,
+              3256
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "heroNote": "Lady Geist は8マップすべてで使われ5勝3敗、Mo & Krill は4勝1敗、Apollo・Pocket は3勝1敗。Abrams は1勝5敗、Venator は1勝4敗、Bebop は0勝3敗。8マップだけなので、今回の結果として読む。",
+  "banNote": "Solomon と Violet は5マップ、Lash は4マップで BAN された。Leviathan は決勝の2マップとも Doorman と Solomon、YFP は2マップとも Dynamo と Solomon を BAN した。Cloud9 は出た3マップすべてで Violet を BAN した。",
+  "takeaways": [
+    {
+      "title": "NA 決勝は2マップとも20分前に終わった",
+      "body": "Map 1 は 17:01、Map 2 は 19:50。これまでのレポート（#65〜#69、APAC #3〜#6）で20分を切ったマップはこの2つだけで、次に短いのは #65 EU 決勝 Map 2 の 21:24。Cloud9 は2マップとも10分で5,000以上リードし、最初の Mid-Boss を取ってそのまま押し切った。YFP のキルは2マップ合計で19。"
+    },
+    {
+      "title": "Cloud9 はチャレンジャーから3連勝で王座に戻った",
+      "body": "#68 決勝で YFP に負けて連覇が10で止まり、今回はチャレンジャーからの出場。New Legacy を 34:16 で、YFP を 2-0 で倒した。3マップで Mid-Boss を4回すべて取り、Saiah は3マップでデス0〜4だった。"
+    },
+    {
+      "title": "最初の Mid-Boss を取った側が6勝2敗",
+      "body": "負けたのは EU 決勝 Map 2 の Buff Enjoyers（21:06 に取ったが 28:18 を落とした）と、NA 予選 Map 2 の FPS Lounge（23:29 に取ったが 31:09 を落とした）。どちらも2回目の Mid-Boss を取った側が勝った。"
+    },
+    {
+      "title": "Lady Geist は8マップ全部で使われた",
+      "body": "各チームの1手目に4回選ばれ（YFP が決勝2マップ、Leviathan が EU 決勝 Map 2、Kastalia がチャレンジャー）、5勝3敗。BAN は0回。Solomon は5マップで BAN され、通った2マップ（Cloud9 のチャレンジャー、New Legacy の予選 Map 2）はどちらも勝った。"
+    }
+  ],
+  "practice": [
+    "最初の Mid-Boss を取ったあと、2回目まで取り切れたか",
+    "10分で5,000以上負けている試合で、Mid-Boss 前に何をしたか"
+  ],
+  "sources": [
+    {
+      "label": "Deadlock API（マッチデータ）",
+      "url": "https://api.deadlock-api.com/"
+    },
+    {
+      "label": "Night Shift #69 配信アーカイブ（YouTube）",
+      "url": "https://www.youtube.com/watch?v=jNWPcpqaMRQ"
+    },
+    {
+      "label": "Deadlock Night Shift 69 EU（EDL.GG、ドラフトも）",
+      "url": "https://edl.gg/events/deadlock-night-shift-69-eu"
+    },
+    {
+      "label": "Deadlock Night Shift 69 NA（EDL.GG、ドラフトも）",
+      "url": "https://edl.gg/events/deadlock-night-shift-69-na"
+    },
+    {
+      "label": "EU 決勝シリーズ（EDL.GG）",
+      "url": "https://edl.gg/events/deadlock-night-shift-69-eu/series/grand-final-1-deadlock-night-shift-69-eu-template-grand-final"
+    },
+    {
+      "label": "NA 決勝シリーズ（EDL.GG）",
+      "url": "https://edl.gg/events/deadlock-night-shift-69-na/series/grand-final-1-deadlock-night-shift-69-na-template-grand-final"
+    },
+    {
+      "label": "Deadlock Night Shift #68 のレポート",
+      "url": "https://nishi-yura.github.io/deadlock-report/7/"
+    }
+  ]
+}
