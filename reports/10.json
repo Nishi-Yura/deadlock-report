@@ -1,0 +1,958 @@
+{
+  "id": 10,
+  "event": "Deadlock Night Shift APAC #7",
+  "title": "Deadlock Night Shift APAC #7",
+  "date": "2026-12-18",
+  "headline": "AUSKR がチャレンジャーから3マップ全勝で APAC 3回目の優勝。前回の決勝で負けた Team Focus を 2-0",
+  "series": [
+    {
+      "region": "APAC",
+      "teams": [
+        "AUSKR",
+        "Team Focus"
+      ],
+      "score": [
+        2,
+        0
+      ],
+      "note": "AUSKR は APAC #3・#5 に続いて3回目の優勝。APAC #6 の決勝では同じ Team Focus に 0-2 で負けていた"
+    },
+    {
+      "region": "APAC",
+      "stage": "チャレンジャー",
+      "teams": [
+        "OT",
+        "AUSKR"
+      ],
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "region": "APAC",
+      "stage": "予選",
+      "teams": [
+        "OT",
+        "Glorp Stone"
+      ],
+      "score": [
+        2,
+        0
+      ],
+      "date": "2026-12-16",
+      "note": "12/16 開催"
+    }
+  ],
+  "maps": [
+    {
+      "id": "apac1",
+      "region": "APAC",
+      "no": 1,
+      "winner": "AUSKR",
+      "firstPick": "Team Focus",
+      "duration": "38:45",
+      "matchId": 156407343,
+      "flow": "AUSKR が9分で2,700、15分で1.08万リード。20分には1,700まで縮められたが、22:04・29:14・36:38 の Mid-Boss を3回ともとり、38:45 にキル 40-21 で勝利。birdring（Venator）15/0/16、Decay（Warden）10/4/11。",
+      "teams": [
+        {
+          "name": "Team Focus",
+          "picks": [
+            "Pocket",
+            "Holliday",
+            "Mirage",
+            "Shiv",
+            "Solomon",
+            "Calico"
+          ],
+          "bans": [
+            "Mina",
+            "Baba",
+            "Rem"
+          ],
+          "players": [
+            [
+              "Just",
+              "Shiv",
+              7,
+              9,
+              9,
+              37944,
+              31650,
+              3581
+            ],
+            [
+              "toketeshimae",
+              "Holliday",
+              2,
+              2,
+              16,
+              36473,
+              29701,
+              4682
+            ],
+            [
+              "FONO",
+              "Pocket",
+              1,
+              7,
+              9,
+              44116,
+              39728,
+              1479
+            ],
+            [
+              "Cfk1234",
+              "Mirage",
+              6,
+              5,
+              9,
+              45574,
+              26250,
+              9189
+            ],
+            [
+              "Anki",
+              "Solomon",
+              1,
+              10,
+              11,
+              32548,
+              27498,
+              1934
+            ],
+            [
+              "SUNDAYY",
+              "Calico",
+              4,
+              8,
+              13,
+              33417,
+              30215,
+              10253
+            ]
+          ]
+        },
+        {
+          "name": "AUSKR",
+          "picks": [
+            "Warden",
+            "Venator",
+            "Paradox",
+            "Abrams",
+            "Paige",
+            "Doorman"
+          ],
+          "bans": [
+            "Lash",
+            "Lady Geist",
+            "Bebop"
+          ],
+          "players": [
+            [
+              "FaxFox",
+              "Doorman",
+              2,
+              5,
+              20,
+              45123,
+              20656,
+              2319
+            ],
+            [
+              "Bischu",
+              "Abrams",
+              7,
+              5,
+              23,
+              41562,
+              20636,
+              12267
+            ],
+            [
+              "Decay",
+              "Warden",
+              10,
+              4,
+              11,
+              52177,
+              38113,
+              15062
+            ],
+            [
+              "birdring",
+              "Venator",
+              15,
+              0,
+              16,
+              55141,
+              51177,
+              9263
+            ],
+            [
+              "Inspo",
+              "Paige",
+              3,
+              2,
+              24,
+              40957,
+              32335,
+              6611
+            ],
+            [
+              "Fragmaz",
+              "Paradox",
+              3,
+              6,
+              19,
+              38586,
+              27867,
+              8967
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apac2",
+      "region": "APAC",
+      "no": 2,
+      "winner": "AUSKR",
+      "firstPick": "Team Focus",
+      "duration": "28:14",
+      "matchId": 156423701,
+      "flow": "9分までは Team Focus が最大1,500リード。AUSKR が12分で1.18万リードに返し、18:02 と 25:33 の Mid-Boss をとって20分で2.71万リード、28:14 にキル 48-13 で勝利。Decay（Shiv）13/1/20、Fragmaz（Paradox）10/1/25。",
+      "teams": [
+        {
+          "name": "Team Focus",
+          "picks": [
+            "Venator",
+            "Holliday",
+            "Mirage",
+            "Rem",
+            "Silver",
+            "Victor"
+          ],
+          "bans": [
+            "Mina",
+            "Lash",
+            "Doorman"
+          ],
+          "players": [
+            [
+              "toketeshimae",
+              "Holliday",
+              0,
+              5,
+              4,
+              22923,
+              20825,
+              2949
+            ],
+            [
+              "Just",
+              "Venator",
+              5,
+              7,
+              5,
+              25144,
+              19473,
+              3100
+            ],
+            [
+              "FONO",
+              "Silver",
+              2,
+              8,
+              6,
+              26971,
+              20972,
+              7727
+            ],
+            [
+              "Cfk1234",
+              "Victor",
+              2,
+              10,
+              1,
+              27809,
+              19816,
+              22072
+            ],
+            [
+              "Anki",
+              "Rem",
+              1,
+              10,
+              4,
+              22497,
+              13201,
+              5525
+            ],
+            [
+              "SUNDAYY",
+              "Mirage",
+              3,
+              8,
+              4,
+              23616,
+              21682,
+              5156
+            ]
+          ]
+        },
+        {
+          "name": "AUSKR",
+          "picks": [
+            "Warden",
+            "Abrams",
+            "Paradox",
+            "Shiv",
+            "Paige",
+            "Calico"
+          ],
+          "bans": [
+            "Pocket",
+            "Lady Geist",
+            "Bebop"
+          ],
+          "players": [
+            [
+              "birdring",
+              "Warden",
+              8,
+              3,
+              13,
+              34205,
+              23088,
+              7289
+            ],
+            [
+              "Inspo",
+              "Paige",
+              4,
+              1,
+              29,
+              37842,
+              34321,
+              7589
+            ],
+            [
+              "Bischu",
+              "Abrams",
+              6,
+              4,
+              21,
+              32138,
+              19454,
+              6238
+            ],
+            [
+              "Decay",
+              "Shiv",
+              13,
+              1,
+              20,
+              47430,
+              43314,
+              6535
+            ],
+            [
+              "Fragmaz",
+              "Paradox",
+              10,
+              1,
+              25,
+              34327,
+              31472,
+              8893
+            ],
+            [
+              "FaxFox",
+              "Calico",
+              7,
+              3,
+              17,
+              35159,
+              26804,
+              11658
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apacc1",
+      "region": "APAC",
+      "stage": "チャレンジャー",
+      "no": 1,
+      "winner": "AUSKR",
+      "firstPick": "AUSKR",
+      "duration": "30:05",
+      "matchId": 156392407,
+      "flow": "AUSKR が12分で6,000リード、15分は OT が5,200リードに返した。AUSKR が 19:31 と 26:51 の Mid-Boss をとって20分で1.15万リード、30:05 にキル 45-20 で勝利。Inspo（Vindicta）10/2/20、Decay（Warden）9/3/19。",
+      "teams": [
+        {
+          "name": "AUSKR",
+          "picks": [
+            "Pocket",
+            "Holliday",
+            "Baba",
+            "Warden",
+            "Calico",
+            "Vindicta"
+          ],
+          "bans": [
+            "Lash",
+            "Paradox",
+            "Rem"
+          ],
+          "players": [
+            [
+              "FaxFox",
+              "Holliday",
+              7,
+              5,
+              18,
+              31927,
+              22724,
+              3023
+            ],
+            [
+              "birdring",
+              "Pocket",
+              6,
+              3,
+              17,
+              47266,
+              24503,
+              1327
+            ],
+            [
+              "Inspo",
+              "Vindicta",
+              10,
+              2,
+              20,
+              35818,
+              32378,
+              273
+            ],
+            [
+              "Decay",
+              "Warden",
+              9,
+              3,
+              19,
+              41241,
+              26659,
+              16361
+            ],
+            [
+              "Bischu",
+              "Baba",
+              7,
+              3,
+              22,
+              38107,
+              24605,
+              2774
+            ],
+            [
+              "Fragmaz",
+              "Calico",
+              6,
+              4,
+              23,
+              36680,
+              23968,
+              10775
+            ]
+          ]
+        },
+        {
+          "name": "OT",
+          "picks": [
+            "Mina",
+            "Abrams",
+            "Yamato",
+            "Paige",
+            "Haze",
+            "Bebop"
+          ],
+          "bans": [
+            "Lady Geist",
+            "Venator",
+            "Shiv"
+          ],
+          "players": [
+            [
+              "sire",
+              "Mina",
+              6,
+              7,
+              2,
+              33139,
+              33801,
+              7733
+            ],
+            [
+              "ARandomDeadDude",
+              "Bebop",
+              5,
+              7,
+              6,
+              24940,
+              19438,
+              5755
+            ],
+            [
+              "fletch",
+              "Yamato",
+              1,
+              10,
+              6,
+              26215,
+              18189,
+              6430
+            ],
+            [
+              "Adam",
+              "Abrams",
+              4,
+              9,
+              8,
+              24958,
+              15927,
+              8153
+            ],
+            [
+              "Whitearmor",
+              "Haze",
+              2,
+              7,
+              4,
+              29799,
+              14635,
+              1872
+            ],
+            [
+              "nicoos",
+              "Paige",
+              2,
+              5,
+              10,
+              25124,
+              23565,
+              2785
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apacq1",
+      "region": "APAC",
+      "stage": "予選",
+      "no": 1,
+      "winner": "OT",
+      "firstPick": "Glorp Stone",
+      "duration": "28:19",
+      "matchId": 155307669,
+      "flow": "OT が10分で5,000リード。17:38 の Mid-Boss をとり、20分で約3万リード。25:48 の Mid-Boss は Glorp Stone がとったが、28:19 にキル 47-10 で勝利。OT は6人合わせて10デス。fletch（Yamato）12/1/19、ARandomDeadDude（Baba）12/1/17。",
+      "teams": [
+        {
+          "name": "Glorp Stone",
+          "picks": [
+            "Abrams",
+            "Lash",
+            "Warden",
+            "Shiv",
+            "Ivy",
+            "Vindicta"
+          ],
+          "bans": [
+            "Lady Geist",
+            "Holliday",
+            "Paige"
+          ],
+          "players": [
+            [
+              "Cakef",
+              "Shiv",
+              2,
+              10,
+              2,
+              22722,
+              13090,
+              2098
+            ],
+            [
+              "tirath",
+              "Vindicta",
+              4,
+              10,
+              1,
+              26012,
+              18234,
+              1313
+            ],
+            [
+              "Shiliu88",
+              "Warden",
+              0,
+              4,
+              1,
+              36669,
+              16650,
+              7114
+            ],
+            [
+              "Jai_Stacked",
+              "Abrams",
+              1,
+              9,
+              7,
+              24849,
+              14322,
+              6739
+            ],
+            [
+              "DiscoVirtuoso",
+              "Lash",
+              3,
+              8,
+              4,
+              23738,
+              17561,
+              4541
+            ],
+            [
+              "Sheep",
+              "Ivy",
+              0,
+              6,
+              3,
+              26360,
+              13161,
+              4115
+            ]
+          ]
+        },
+        {
+          "name": "OT",
+          "picks": [
+            "Venator",
+            "Pocket",
+            "Billy",
+            "Solomon",
+            "Yamato",
+            "Baba"
+          ],
+          "bans": [
+            "Mina",
+            "Paradox",
+            "Rem"
+          ],
+          "players": [
+            [
+              "fletch",
+              "Yamato",
+              12,
+              1,
+              19,
+              38912,
+              39421,
+              12890
+            ],
+            [
+              "ARandomDeadDude",
+              "Baba",
+              12,
+              1,
+              17,
+              36534,
+              29891,
+              9053
+            ],
+            [
+              "Whitearmor",
+              "Pocket",
+              7,
+              1,
+              13,
+              39801,
+              28465,
+              1977
+            ],
+            [
+              "Adam",
+              "Billy",
+              4,
+              3,
+              19,
+              34777,
+              15126,
+              3246
+            ],
+            [
+              "sire",
+              "Venator",
+              5,
+              1,
+              20,
+              47243,
+              33686,
+              4409
+            ],
+            [
+              "nicoos",
+              "Solomon",
+              7,
+              3,
+              13,
+              33630,
+              20707,
+              1563
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "apacq2",
+      "region": "APAC",
+      "stage": "予選",
+      "no": 2,
+      "winner": "OT",
+      "firstPick": "Glorp Stone",
+      "duration": "33:40",
+      "matchId": 155319252,
+      "flow": "OT が10分で4,800、20分で8,800リード。20:14 と 29:59 の Mid-Boss を両方とり、33:40 にキル 52-22 で勝利。fletch（Drifter）12/3/20、nicoos（Rem）10/3/21。",
+      "teams": [
+        {
+          "name": "Glorp Stone",
+          "picks": [
+            "Venator",
+            "Paradox",
+            "Violet",
+            "Baba",
+            "Silver",
+            "Shiv"
+          ],
+          "bans": [
+            "Lash",
+            "Abrams",
+            "Holliday"
+          ],
+          "players": [
+            [
+              "Sheep",
+              "Violet",
+              4,
+              5,
+              8,
+              38542,
+              32840,
+              5458
+            ],
+            [
+              "Cakef",
+              "Silver",
+              1,
+              7,
+              7,
+              29666,
+              22186,
+              6897
+            ],
+            [
+              "tirath",
+              "Paradox",
+              2,
+              10,
+              7,
+              31162,
+              26924,
+              3276
+            ],
+            [
+              "Shiliu88",
+              "Venator",
+              5,
+              12,
+              3,
+              34440,
+              25986,
+              5894
+            ],
+            [
+              "Jai_Stacked",
+              "Shiv",
+              8,
+              9,
+              4,
+              32114,
+              26998,
+              5977
+            ],
+            [
+              "DiscoVirtuoso",
+              "Baba",
+              2,
+              9,
+              7,
+              32833,
+              34654,
+              5493
+            ]
+          ]
+        },
+        {
+          "name": "OT",
+          "picks": [
+            "Mina",
+            "Pocket",
+            "Billy",
+            "Rem",
+            "Bebop",
+            "Drifter"
+          ],
+          "bans": [
+            "Lady Geist",
+            "Apollo",
+            "Celeste"
+          ],
+          "players": [
+            [
+              "fletch",
+              "Drifter",
+              12,
+              3,
+              20,
+              41128,
+              39744,
+              8843
+            ],
+            [
+              "sire",
+              "Mina",
+              10,
+              4,
+              15,
+              47349,
+              37247,
+              13861
+            ],
+            [
+              "Whitearmor",
+              "Pocket",
+              7,
+              4,
+              16,
+              45684,
+              32350,
+              1935
+            ],
+            [
+              "Adam",
+              "Billy",
+              7,
+              3,
+              25,
+              41100,
+              32167,
+              6459
+            ],
+            [
+              "ARandomDeadDude",
+              "Bebop",
+              6,
+              5,
+              19,
+              42351,
+              27530,
+              8095
+            ],
+            [
+              "nicoos",
+              "Rem",
+              10,
+              3,
+              21,
+              41474,
+              32679,
+              27837
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "heroNote": "Pocket と Warden が3勝1敗。AUSKR の Warden は3マップとも勝ち（Decay 2回、birdring 1回）。Billy は OT の予選2マップで2勝。Shiv は1勝3敗、Mirage は Team Focus の決勝2マップで0勝2敗。5マップだけなので、今回の結果として読む。",
+  "banNote": "Lady Geist は5マップすべてで BAN された（AUSKR と OT が2回ずつ、Glorp Stone が1回）。Lash は4マップ、Mina と Rem は3マップ。Team Focus は決勝2マップとも最初の BAN を Mina に使い、AUSKR は2マップとも Lady Geist と Bebop を BAN した。",
+  "takeaways": [
+    {
+      "title": "AUSKR はチャレンジャーから3マップ全勝で優勝",
+      "body": "チャレンジャー OT 1-0、決勝 Team Focus 2-0。APAC の優勝は #3 AUSKR、#4 OT、#5 AUSKR、#6 Team Focus、#7 AUSKR。前回の決勝で 0-2 で負けた Team Focus に、同じスコアで返した。"
+    },
+    {
+      "title": "AUSKR は自分たちの3マップで Mid-Boss 7回をすべてとった",
+      "body": "決勝 Map 1 は20分のリードが1,700まで縮んでいたが、22:04 以降の3回をとって38分で勝った。チャレンジャーも15分は OT が5,200リードしていたが、19:31 の Mid-Boss のあと20分で1.15万リードに返した。5マップ全体では Mid-Boss 11回のうち10回を勝ったチームがとった。"
+    },
+    {
+      "title": "AUSKR は決勝2マップとも Warden を全体2番目にとった",
+      "body": "Team Focus が先行ピックで、AUSKR の最初のピックが Warden。Map 1 は Decay が 10/4/11、Map 2 は birdring が 8/3/13。チャレンジャーでも Decay の Warden で 9/3/19。"
+    },
+    {
+      "title": "Lady Geist は5マップすべてで BAN",
+      "body": "Team Focus 以外の3チームが BAN し、Team Focus は決勝2マップとも AUSKR に BAN された。APAC #6 では Team Focus が出した2マップで2勝し、残りの3マップは BAN されていた。"
+    }
+  ],
+  "practice": [
+    "負けている時間に Mid-Boss をとりにいくタイミング",
+    "Warden を早めにとったときのレーン"
+  ],
+  "sources": [
+    {
+      "label": "Deadlock API（マッチデータ）",
+      "url": "https://api.deadlock-api.com/"
+    },
+    {
+      "label": "Night Shift APAC #07 配信アーカイブ（YouTube）",
+      "url": "https://www.youtube.com/watch?v=Og-H-gLbnUU"
+    },
+    {
+      "label": "APAC 決勝 Team Focus vs AUSKR（YouTube）",
+      "url": "https://www.youtube.com/watch?v=Mu92KN-rZhk"
+    },
+    {
+      "label": "APAC チャレンジャー AUSKR vs OT（YouTube）",
+      "url": "https://www.youtube.com/watch?v=IsVz6pCl0Co"
+    },
+    {
+      "label": "Deadlock Night Shift 7 APAC（EDL.GG、ドラフト含む）",
+      "url": "https://edl.gg/events/deadlock-night-shift-7-apac"
+    },
+    {
+      "label": "APAC 決勝シリーズ（EDL.GG）",
+      "url": "https://edl.gg/events/deadlock-night-shift-7-apac/series/grand-final-1-deadlock-night-shift-7-apac-template-grand-final"
+    },
+    {
+      "label": "APAC チャレンジャーシリーズ（EDL.GG）",
+      "url": "https://edl.gg/events/deadlock-night-shift-7-apac/series/challenger-1-deadlock-night-shift-7-apac-template-challenger"
+    },
+    {
+      "label": "APAC 予選シリーズ（EDL.GG）",
+      "url": "https://edl.gg/events/deadlock-night-shift-7-apac/series/qualifier-1-deadlock-night-shift-7-apac-series-1"
+    },
+    {
+      "label": "12/10 アップデートまとめ",
+      "url": "https://nishi-yura.github.io/deadlock-report/patch/2026-12-10/"
+    },
+    {
+      "label": "Deadlock Night Shift APAC #6 のレポート",
+      "url": "https://nishi-yura.github.io/deadlock-report/8/"
+    }
+  ]
+}
